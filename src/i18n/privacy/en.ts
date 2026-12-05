@@ -82,7 +82,7 @@ const en: PrivacyPolicy = {
       paragraphs: ["Some features rely on third-party services that process limited data under their own privacy policies:"],
       bullets: [
         "Google Play: downloads, updates and Pro purchases go through Google Play. Google processes your payment details; we only receive confirmation of your purchase status.",
-        "Google Mobile Ads (free version only): may collect device identifiers such as the advertising ID, IP address and general device information to show and measure ads. Where required by law we ask for your consent, and you can limit ad personalization in Android settings. Fortryn Pro has no ads.",
+        "No advertising: Fortryn contains no advertising SDK. If that ever changes, we will update this policy first, and your app list and traffic will still never be shared with advertisers.",
         "Google Play Integrity (if enabled in a future version): may be used to check that the app and device have not been tampered with. Signals are produced by Google and checked by our server; they do not include your app list or traffic.",
       ],
     },

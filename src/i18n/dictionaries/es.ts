@@ -93,7 +93,7 @@ const es: Dictionary = {
   plans: {
     eyebrow: "Planes",
     title: "La protección esencial sigue siendo gratis",
-    subtitle: "Pro añade control avanzado y elimina los anuncios. Los precios se anunciarán en el lanzamiento.",
+    subtitle: "Pro añadirá control avanzado. Los precios se anunciarán en el lanzamiento.",
     feature: "Función",
     free: "Gratis",
     pro: "Pro",
@@ -105,10 +105,9 @@ const es: Dictionary = {
       { feature: "Perfiles y horarios", free: "Limitado", pro: "Completo" },
       { feature: "Registro de tráfico", free: "Resumen", pro: "Historial completo" },
       { feature: "Evaluación de seguridad", free: "Comprobaciones básicas", pro: "Informes avanzados" },
-      { feature: "Anuncios", free: "Pocos, nunca intrusivos", pro: "Ninguno" },
     ],
     adsNote:
-      "Nunca verás anuncios al bloquear una app, activar el firewall o leer una alerta de seguridad. Tu lista de apps y tu tráfico nunca se comparten con anunciantes.",
+      "Fortryn no tiene anuncios. Tu lista de apps y tu tráfico nunca se comparten con anunciantes.",
   },
   waitlist: {
     eyebrow: "Acceso anticipado",

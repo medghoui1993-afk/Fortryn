@@ -93,7 +93,7 @@ const fr: Dictionary = {
   plans: {
     eyebrow: "Offres",
     title: "La protection essentielle reste gratuite",
-    subtitle: "Pro ajoute un contrôle avancé et supprime les publicités. Les tarifs seront annoncés au lancement.",
+    subtitle: "Pro ajoutera un contrôle avancé. Les tarifs seront annoncés au lancement.",
     feature: "Fonctionnalité",
     free: "Gratuit",
     pro: "Pro",
@@ -105,10 +105,9 @@ const fr: Dictionary = {
       { feature: "Profils et planification", free: "Limité", pro: "Complet" },
       { feature: "Journal du trafic", free: "Résumé", pro: "Historique complet" },
       { feature: "Évaluation de sécurité", free: "Vérifications de base", pro: "Rapports avancés" },
-      { feature: "Publicités", free: "Rares, jamais intrusives", pro: "Aucune" },
     ],
     adsNote:
-      "Aucune publicité quand vous bloquez une appli, activez le pare-feu ou lisez une alerte de sécurité. Votre liste d'applis et votre trafic ne sont jamais partagés avec des annonceurs.",
+      "Aucune publicité dans Fortryn. Votre liste d'applis et votre trafic ne sont jamais partagés avec des annonceurs.",
   },
   waitlist: {
     eyebrow: "Accès anticipé",

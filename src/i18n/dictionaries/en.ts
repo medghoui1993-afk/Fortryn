@@ -91,7 +91,7 @@ const en = {
   plans: {
     eyebrow: "Plans",
     title: "Core protection stays free",
-    subtitle: "Pro adds advanced control and removes ads. Pricing will be announced at launch.",
+    subtitle: "Pro will add advanced control. Pricing will be announced at launch.",
     feature: "Feature",
     free: "Free",
     pro: "Pro",
@@ -103,10 +103,9 @@ const en = {
       { feature: "Profiles & schedules", free: "Limited", pro: "Full" },
       { feature: "Traffic log", free: "Summary", pro: "Full history" },
       { feature: "Security assessment", free: "Core checks", pro: "Advanced reports" },
-      { feature: "Ads", free: "Few, never intrusive", pro: "None" },
     ],
     adsNote:
-      "Ads never appear when you block an app, toggle the firewall or read a security alert. Your app list and traffic are never shared with advertisers.",
+      "No ads in Fortryn. Your app list and traffic are never shared with advertisers.",
   },
   waitlist: {
     eyebrow: "Early access",

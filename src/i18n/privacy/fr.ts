@@ -63,7 +63,7 @@ const fr: PrivacyPolicy = {
       paragraphs: ["Certaines fonctions s'appuient sur des services tiers qui traitent des données limitées selon leurs propres politiques :"],
       bullets: [
         "Google Play : téléchargements, mises à jour et achats Pro passent par Google Play. Google traite vos données de paiement ; nous recevons seulement la confirmation du statut de votre achat.",
-        "Google Mobile Ads (version gratuite uniquement) : peut collecter des identifiants de l'appareil comme l'identifiant publicitaire, l'adresse IP et des informations générales sur l'appareil pour afficher et mesurer les publicités. Lorsque la loi l'exige, nous demandons votre consentement, et vous pouvez limiter la personnalisation des annonces dans les paramètres Android. Fortryn Pro est sans publicité.",
+        "Aucune publicité : Fortryn ne contient aucun SDK publicitaire. Si cela devait changer, nous mettrions d'abord cette politique à jour, et votre liste d'applis et votre trafic ne seraient toujours jamais partagés avec des annonceurs.",
         "Google Play Integrity (si activé dans une version future) : peut servir à vérifier que l'appli et l'appareil n'ont pas été modifiés. Les signaux sont produits par Google et vérifiés par notre serveur ; ils n'incluent ni votre liste d'applis ni votre trafic.",
       ],
     },
