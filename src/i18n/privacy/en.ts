@@ -103,7 +103,7 @@ const en: PrivacyPolicy = {
       paragraphs: [
         "fortryn.com is hosted on Vercel. Like most web hosts, Vercel processes technical data such as your IP address, browser type and the pages requested, to deliver the site and protect it against abuse.",
         "The website currently uses no advertising, no analytics and no tracking cookies. Your language is detected from your browser's language setting and is not stored.",
-        "If we later add a waitlist, we will collect only the email address you submit, use it only to tell you about Fortryn, and update this policy first.",
+        "If you join the waitlist, we store your email address, the site language you used and the date you signed up. This is kept in a database hosted by Supabase in the European Union (Frankfurt). We use it only to tell you about Fortryn's beta and launch, never share or sell it, and delete it when you ask us to.",
       ],
     },
     {

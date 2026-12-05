@@ -84,7 +84,7 @@ const es: PrivacyPolicy = {
       paragraphs: [
         "fortryn.com está alojado en Vercel. Como la mayoría de los proveedores de alojamiento, Vercel procesa datos técnicos como tu dirección IP, el tipo de navegador y las páginas solicitadas, para servir el sitio y protegerlo contra abusos.",
         "Actualmente el sitio no usa publicidad, analítica ni cookies de seguimiento. Tu idioma se detecta a partir de la configuración de idioma de tu navegador y no se guarda.",
-        "Si más adelante añadimos una lista de espera, solo recopilaremos el correo electrónico que envíes, lo usaremos únicamente para informarte sobre Fortryn y actualizaremos esta política antes.",
+        "Si te unes a la lista de espera, guardamos tu correo electrónico, el idioma del sitio que usaste y la fecha de registro, en una base de datos alojada por Supabase en la Unión Europea (Fráncfort). Solo lo usamos para informarte sobre la beta y el lanzamiento de Fortryn, nunca lo compartimos ni lo vendemos, y lo eliminamos cuando nos lo pidas.",
       ],
     },
     {

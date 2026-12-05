@@ -20,6 +20,7 @@ const es: Dictionary = {
     subtitle:
       "Fortryn es un firewall local para Android. Elige qué apps pueden acceder a internet, ve qué está bloqueado y qué no, y revisa indicadores de seguridad en lenguaje sencillo.",
     primary: "Próximamente en Google Play",
+    waitlistCta: "Únete a la lista de espera",
     secondary: "Descubre Fortryn",
     trust: ["Sin root", "Sin cuenta", "Tus datos se quedan en tu teléfono"],
   },
@@ -108,6 +109,19 @@ const es: Dictionary = {
     ],
     adsNote:
       "Nunca verás anuncios al bloquear una app, activar el firewall o leer una alerta de seguridad. Tu lista de apps y tu tráfico nunca se comparten con anunciantes.",
+  },
+  waitlist: {
+    eyebrow: "Acceso anticipado",
+    title: "Sé de los primeros en probar Fortryn",
+    subtitle: "Deja tu correo y te avisaremos cuando abra la beta. Un solo correo en el lanzamiento — sin spam.",
+    label: "Correo electrónico",
+    placeholder: "tu@ejemplo.com",
+    button: "Unirme",
+    sending: "Enviando…",
+    success: "Ya estás en la lista. Te escribiremos cuando Fortryn esté listo.",
+    invalid: "Introduce un correo electrónico válido.",
+    error: "Algo salió mal. Inténtalo de nuevo en un momento.",
+    note: "Solo usamos tu correo para informarte sobre Fortryn. Puedes pedirnos que lo eliminemos en cualquier momento. Consulta nuestra política de privacidad.",
   },
   faq: {
     eyebrow: "Preguntas",

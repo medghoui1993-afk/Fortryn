@@ -4,6 +4,7 @@ import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { WaitlistForm } from "@/components/waitlist-form";
 import { PhoneMock } from "@/components/phone-mock";
 import {
   CheckIcon,
@@ -61,13 +62,12 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 {t.hero.subtitle}
               </p>
               <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
-                <span
-                  aria-disabled="true"
-                  className="inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background"
+                <a
+                  href="#waitlist"
+                  className="inline-flex items-center rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-90"
                 >
-                  <PlayIcon className="size-4" />
-                  {t.hero.primary}
-                </span>
+                  {t.hero.waitlistCta}
+                </a>
                 <a
                   href="#how-it-works"
                   className="inline-flex items-center rounded-full border border-border bg-surface px-6 py-3 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
@@ -75,7 +75,11 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   {t.hero.secondary}
                 </a>
               </div>
-              <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted lg:justify-start">
+              <p className="mt-5 flex items-center justify-center gap-2 text-sm text-muted lg:justify-start">
+                <PlayIcon className="size-4" />
+                {t.hero.primary}
+              </p>
+              <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted lg:justify-start">
                 {t.hero.trust.map((item) => (
                   <li key={item} className="flex items-center gap-1.5">
                     <CheckIcon className="size-4 text-accent" />
@@ -192,6 +196,16 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </table>
           </div>
           <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted">{t.plans.adsNote}</p>
+        </Section>
+
+        {/* Waitlist */}
+        <Section id="waitlist">
+          <div className="rounded-3xl border border-border bg-surface px-6 py-14 sm:px-12">
+            <SectionHeading eyebrow={t.waitlist.eyebrow} title={t.waitlist.title} subtitle={t.waitlist.subtitle} />
+            <div className="mt-10">
+              <WaitlistForm lang={lang} t={t.waitlist} />
+            </div>
+          </div>
         </Section>
 
         {/* FAQ */}

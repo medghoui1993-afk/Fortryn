@@ -20,6 +20,7 @@ const fr: Dictionary = {
     subtitle:
       "Fortryn est un pare-feu local pour Android. Choisissez quelles applis accèdent à Internet, voyez ce qui est bloqué et ce qui ne l'est pas, et consultez des indicateurs de sécurité en langage clair.",
     primary: "Bientôt sur Google Play",
+    waitlistCta: "Rejoindre la liste d'attente",
     secondary: "Découvrir Fortryn",
     trust: ["Sans root", "Sans compte", "Vos données restent sur votre téléphone"],
   },
@@ -108,6 +109,19 @@ const fr: Dictionary = {
     ],
     adsNote:
       "Aucune publicité quand vous bloquez une appli, activez le pare-feu ou lisez une alerte de sécurité. Votre liste d'applis et votre trafic ne sont jamais partagés avec des annonceurs.",
+  },
+  waitlist: {
+    eyebrow: "Accès anticipé",
+    title: "Soyez parmi les premiers à essayer Fortryn",
+    subtitle: "Laissez votre e-mail et nous vous préviendrons à l'ouverture de la bêta. Un seul e-mail au lancement — pas de spam.",
+    label: "Adresse e-mail",
+    placeholder: "vous@exemple.com",
+    button: "Rejoindre",
+    sending: "Envoi…",
+    success: "Vous êtes inscrit. Nous vous écrirons quand Fortryn sera prêt.",
+    invalid: "Veuillez saisir une adresse e-mail valide.",
+    error: "Une erreur s'est produite. Veuillez réessayer dans un instant.",
+    note: "Nous utilisons votre e-mail uniquement pour vous parler de Fortryn. Vous pouvez demander sa suppression à tout moment. Voir notre politique de confidentialité.",
   },
   faq: {
     eyebrow: "FAQ",

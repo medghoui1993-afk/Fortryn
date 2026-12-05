@@ -84,7 +84,7 @@ const fr: PrivacyPolicy = {
       paragraphs: [
         "fortryn.com est hébergé par Vercel. Comme la plupart des hébergeurs, Vercel traite des données techniques telles que votre adresse IP, le type de navigateur et les pages demandées, afin de diffuser le site et de le protéger contre les abus.",
         "Le site n'utilise actuellement ni publicité, ni outil d'analyse, ni cookie de suivi. Votre langue est détectée à partir du réglage de langue de votre navigateur et n'est pas enregistrée.",
-        "Si nous ajoutons une liste d'attente, nous collecterons uniquement l'adresse e-mail que vous fournissez, l'utiliserons seulement pour vous informer sur Fortryn, et mettrons cette politique à jour au préalable.",
+        "Si vous rejoignez la liste d'attente, nous enregistrons votre adresse e-mail, la langue du site utilisée et la date d'inscription, dans une base de données hébergée par Supabase dans l'Union européenne (Francfort). Nous l'utilisons uniquement pour vous informer de la bêta et du lancement de Fortryn, ne la partageons ni ne la vendons jamais, et la supprimons sur simple demande.",
       ],
     },
     {

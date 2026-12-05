@@ -18,6 +18,7 @@ const en = {
     subtitle:
       "Fortryn is a local firewall for Android. Choose which apps can reach the internet, see what is blocked and what isn't, and review security indicators in plain language.",
     primary: "Coming soon to Google Play",
+    waitlistCta: "Join the waitlist",
     secondary: "See what Fortryn does",
     trust: ["No root", "No account", "Data stays on your phone"],
   },
@@ -106,6 +107,19 @@ const en = {
     ],
     adsNote:
       "Ads never appear when you block an app, toggle the firewall or read a security alert. Your app list and traffic are never shared with advertisers.",
+  },
+  waitlist: {
+    eyebrow: "Early access",
+    title: "Be the first to try Fortryn",
+    subtitle: "Leave your email and we'll tell you when the beta opens. One email at launch — no spam.",
+    label: "Email address",
+    placeholder: "you@example.com",
+    button: "Join",
+    sending: "Joining…",
+    success: "You're on the list. We'll email you when Fortryn is ready.",
+    invalid: "Please enter a valid email address.",
+    error: "Something went wrong. Please try again in a moment.",
+    note: "We only use your email to tell you about Fortryn. You can ask us to delete it at any time. See our privacy policy.",
   },
   faq: {
     eyebrow: "FAQ",
