@@ -134,6 +134,7 @@ const en = {
     ],
   },
   footer: {
+    privacy: "Privacy policy",
     tagline: "Your apps. Your network. Your control.",
     principles: "Local-first · No account required · No traffic content inspection",
     rights: "© 2026 Fortryn. All rights reserved.",

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { localeNames, locales, type Locale } from "@/i18n/config";
 import { ChevronIcon, GlobeIcon } from "./icons";
 
-export function LanguageSwitcher({ current, label }: { current: Locale; label: string }) {
+export function LanguageSwitcher({ current, label, path = "" }: { current: Locale; label: string; path?: string }) {
   return (
     <details className="group relative">
       <summary
@@ -17,7 +17,7 @@ export function LanguageSwitcher({ current, label }: { current: Locale; label: s
         {locales.map((locale) => (
           <li key={locale}>
             <Link
-              href={`/${locale}`}
+              href={`/${locale}${path}`}
               hrefLang={locale}
               lang={locale}
               aria-current={locale === current ? "true" : undefined}

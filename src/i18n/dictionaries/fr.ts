@@ -136,6 +136,7 @@ const fr: Dictionary = {
     ],
   },
   footer: {
+    privacy: "Politique de confidentialité",
     tagline: "Vos applis. Votre réseau. Votre contrôle.",
     principles: "Local d'abord · Sans compte · Aucune inspection du contenu du trafic",
     rights: "© 2026 Fortryn. Tous droits réservés.",

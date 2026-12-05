@@ -136,6 +136,7 @@ const es: Dictionary = {
     ],
   },
   footer: {
+    privacy: "Política de privacidad",
     tagline: "Tus apps. Tu red. Tu control.",
     principles: "Local primero · Sin cuenta · Sin inspección del contenido del tráfico",
     rights: "© 2026 Fortryn. Todos los derechos reservados.",

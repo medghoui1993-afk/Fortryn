@@ -2,13 +2,13 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { LanguageSwitcher } from "@/components/language-switcher";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { PhoneMock } from "@/components/phone-mock";
 import {
   CheckIcon,
   EyeIcon,
   InfoIcon,
-  LogoMark,
   NetworkIcon,
   PlayIcon,
   ShieldCheckIcon,
@@ -41,32 +41,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   if (!isLocale(lang)) notFound();
   const t = await getDictionary(lang);
 
-  const navLinks = [
-    ["features", t.nav.features],
-    ["how-it-works", t.nav.honesty],
-    ["security", t.nav.security],
-    ["plans", t.nav.plans],
-    ["faq", t.nav.faq],
-  ] as const;
-
   return (
     <>
-      <header className="sticky top-0 z-30 border-b border-border/70 bg-background/80 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-          <a href={`/${lang}`} className="flex items-center gap-2 text-lg font-semibold tracking-tight">
-            <LogoMark className="size-7" />
-            Fortryn
-          </a>
-          <nav className="hidden items-center gap-7 text-sm text-muted md:flex">
-            {navLinks.map(([id, label]) => (
-              <a key={id} href={`#${id}`} className="transition-colors hover:text-foreground">
-                {label}
-              </a>
-            ))}
-          </nav>
-          <LanguageSwitcher current={lang} label={t.nav.language} />
-        </div>
-      </header>
+      <SiteHeader lang={lang} nav={t.nav} />
 
       <main>
         {/* Hero */}
@@ -234,17 +211,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </Section>
       </main>
 
-      <footer className="border-t border-border">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 py-12 text-center sm:px-8">
-          <span className="flex items-center gap-2 font-semibold">
-            <LogoMark className="size-6" />
-            Fortryn
-          </span>
-          <p className="text-muted">{t.footer.tagline}</p>
-          <p className="text-sm text-muted">{t.footer.principles}</p>
-          <p className="text-xs text-muted">{t.footer.rights}</p>
-        </div>
-      </footer>
+      <SiteFooter lang={lang} footer={t.footer} />
     </>
   );
 }
