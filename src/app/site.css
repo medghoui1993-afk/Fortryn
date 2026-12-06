@@ -293,31 +293,24 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
   .lp .scenebox svg, .lp .cap-t { animation: none; }
 }
 
-/* faint background figures (Open Peeps, CC0) */
-.lp .has-peep { position: relative; overflow: hidden; }
-.lp .has-peep > .in { position: relative; z-index: 1; }
-.lp .peep { position: absolute; z-index: 0; display: flex; align-items: flex-end; gap: 4px; pointer-events: none; user-select: none; height: clamp(190px, 21vw, 300px); }
-.lp .peep img { height: 100%; width: auto; display: block; }
-.lp .peep-light { opacity: .11; color: #3b1585; }
-.lp .peep-dark { opacity: .16; color: #fff; }
-.lp .peep .prop { height: 34%; width: auto; fill: none; stroke: currentColor; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
-.lp .peep-light .prop .pf { fill: #fff; }
-.lp .peep-dark .prop .pf { fill: #3a1a8c; }
-.lp .peep .prop .pl { fill: currentColor; }
-.lp .peep .prop-video { height: 40%; }
-.lp .peep .prop-sleep { align-self: flex-start; margin-top: 4%; }
-.lp .peep.at-start { inset-inline-start: max(2vw, 8px); }
-.lp .peep.at-end { inset-inline-end: max(2vw, 8px); }
-.lp .peep.at-bottom { bottom: 0; }
-.lp #faq .peep.at-start { inset-inline-start: max(6vw, 16px); }
-.lp .peep.at-top { top: clamp(24px, 4vw, 56px); }
-/* figures face the content: mirror them on RTL pages */
-[dir="rtl"] .lp .peep img, [dir="rtl"] .lp .peep .prop-coffee { transform: scaleX(-1); }
-@media (max-width: 700px) {
-  .lp .peep { height: 150px; }
-  .lp .peep-light { opacity: .08; }
-  .lp .peep-dark { opacity: .12; }
-}
+/* faint background scenes (the founder's illustrations, public/art) */
+.lp .has-art { position: relative; overflow: hidden; }
+.lp .has-art > .in { position: relative; z-index: 1; }
+.lp .scene { position: absolute; z-index: 0; pointer-events: none; user-select: none; height: clamp(200px, 22vw, 300px); }
+.lp .scene img { height: 100%; width: auto; display: block; }
+.lp .scene-light { opacity: .14; }
+.lp .scene-dark { opacity: .16; }
+.lp .scene.at-start { inset-inline-start: max(2vw, 8px); }
+.lp .scene.at-end { inset-inline-end: max(2vw, 8px); }
+.lp .scene.at-bottom { bottom: 12px; }
+.lp .scene.at-top { top: clamp(24px, 4vw, 56px); }
+.lp #faq .scene.at-start { inset-inline-start: max(5vw, 16px); }
+/* sections whose text runs down the art side: give the scene its own room below the text */
+.lp .has-art.room .scene { height: clamp(170px, 16vw, 210px); bottom: 8px; }
+@media (min-width: 901px) { .lp .has-art.room { padding-bottom: calc(clamp(56px, 8vw, 112px) + 96px); } }
+/* never mirrored on RTL: the scenes hold icons and clocks */
+/* on narrow screens the content fills the width and would cover the scenes or sit on top of them */
+@media (max-width: 700px) { .lp .scene { display: none; } }
 
 /* trust band: animated backdrop (rules orbit the phone, never leave it) */
 .lp .trust-anim { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: .45; }
