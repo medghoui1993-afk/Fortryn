@@ -1,27 +1,42 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { Geist, IBM_Plex_Sans_Arabic } from "next/font/google";
+import localFont from "next/font/local";
 import { dirFor, isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import "../globals.css";
+import "../site.css";
 
-const geist = Geist({ variable: "--font-latin", subsets: ["latin"] });
-const plexArabic = IBM_Plex_Sans_Arabic({
-  variable: "--font-arabic",
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
+// Self-hosted, subset to the scripts we use (OFL, see src/fonts/OFL-LICENSE.txt).
+const readex = localFont({
+  src: "../../fonts/readex-latin.woff2",
+  weight: "160 700",
+  variable: "--font-latin",
+  display: "swap",
+  // No Arial fallback face: it has no unicode-range and would catch Arabic before Alexandria.
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122, U+2212" }],
 });
+const alexandria = localFont({
+  src: "../../fonts/alexandria-arabic.woff2",
+  weight: "100 900",
+  variable: "--font-arabic",
+  display: "swap",
+  // No Arial fallback face: it has no unicode-range and would catch Arabic before Alexandria.
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC" }],
+});
+
+/*
+ * Hero A/B test: pick concept 1 or 2 once per browser, before first paint.
+ * ?hero=1 or ?hero=2 forces a concept (for review).
+ */
+const HERO_AB = `try{var d=document.documentElement,q=new URLSearchParams(location.search).get("hero"),c=q==="1"||q==="2"?+q:+localStorage.getItem("fortryn-hero");if(c!==1&&c!==2)c=Math.random()<.5?1:2;localStorage.setItem("fortryn-hero",c);d.dataset.hero=c}catch(e){}`;
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f9fb" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b1220" },
-  ],
-};
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
@@ -55,8 +70,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html
       lang={lang}
       dir={dirFor(lang)}
-      className={`${geist.variable} ${plexArabic.variable} h-full scroll-smooth antialiased`}
+      className={`${readex.variable} ${alexandria.variable} h-full scroll-smooth antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: HERO_AB }} />
+      </head>
       <body className="min-h-full">{children}</body>
     </html>
   );

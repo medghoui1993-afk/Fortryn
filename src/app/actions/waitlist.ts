@@ -13,6 +13,13 @@ export async function joinWaitlist(_prev: WaitlistState, formData: FormData): Pr
   const email = String(formData.get("email") ?? "").trim();
   const rawLocale = String(formData.get("locale") ?? "en");
   const locale = isLocale(rawLocale) ? rawLocale : "en";
+  // Which hero headline the visitor saw (A/B test). Sent only once the
+  // migration in supabase/migrations/20261206_waitlist_hero.sql is applied
+  // and WAITLIST_TRACK_HERO=1 is set.
+  const rawHero = String(formData.get("hero") ?? "");
+  const hero = rawHero === "1" || rawHero === "2" ? Number(rawHero) : null;
+  const payload: Record<string, unknown> = { p_email: email, p_locale: locale };
+  if (process.env.WAITLIST_TRACK_HERO === "1") payload.p_hero = hero;
 
   if (!email || email.length > 254 || !EMAIL_RE.test(email)) return { status: "invalid", email };
 
@@ -27,7 +34,7 @@ export async function joinWaitlist(_prev: WaitlistState, formData: FormData): Pr
     const res = await fetch(`${url}/rest/v1/rpc/join_waitlist`, {
       method: "POST",
       headers: { apikey: key, "Content-Type": "application/json" },
-      body: JSON.stringify({ p_email: email, p_locale: locale }),
+      body: JSON.stringify(payload),
       cache: "no-store",
     });
     if (res.status === 400) return { status: "invalid", email };

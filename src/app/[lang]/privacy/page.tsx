@@ -43,7 +43,9 @@ export default async function PrivacyPage({ params }: PageProps<"/[lang]/privacy
 
   return (
     <>
-      <SiteHeader lang={lang} nav={t.nav} path="/privacy" />
+      <div className="lp">
+        <SiteHeader lang={lang} nav={t.nav} path="/privacy" />
+      </div>
 
       <main className="mx-auto max-w-3xl px-5 py-16 sm:px-8 sm:py-20">
         <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">{policy.title}</h1>
@@ -104,7 +106,9 @@ export default async function PrivacyPage({ params }: PageProps<"/[lang]/privacy
         </div>
       </main>
 
-      <SiteFooter lang={lang} footer={t.footer} />
+      <div className="lp">
+        <SiteFooter lang={lang} footer={t.footer} />
+      </div>
     </>
   );
 }

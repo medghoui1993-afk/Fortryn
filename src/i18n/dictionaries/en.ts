@@ -1,157 +1,235 @@
+// Generated from the approved landing-v2 prototype copy; edit here from now on.
 const en = {
-  meta: {
-    title: "Fortryn — Android firewall & privacy, no root",
-    description:
-      "Choose which apps can reach the internet, understand your connections, and review clear security indicators. A local, no-root firewall for Android.",
+  "meta": {
+    "title": "Fortryn: airplane mode for one app, not your whole phone",
+    "description": "Choose when each app on your Android phone can go online. Fortryn cuts the internet for the apps you pick, at the hours you set, and keeps your settings on your phone."
   },
-  nav: {
-    features: "Features",
-    honesty: "How it works",
-    security: "Security",
-    plans: "Plans",
-    faq: "FAQ",
-    language: "Language",
+  "nav": {
+    "how": "How it works",
+    "moments": "When you need it",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Get early access",
+    "language": "Language"
   },
-  hero: {
-    badge: "Android · No root required",
-    title: "Your apps. Your network. Your control.",
-    subtitle:
-      "Fortryn is a local firewall for Android. Choose which apps can reach the internet, see what is blocked and what isn't, and review security indicators in plain language.",
-    primary: "Coming soon to Google Play",
-    waitlistCta: "Join the waitlist",
-    secondary: "See what Fortryn does",
-    trust: ["No root", "No account", "Data stays on your phone"],
+  "waitlist": {
+    "label": "Your email",
+    "placeholder": "name@example.com",
+    "button": "Get early access",
+    "sending": "Sending…",
+    "success": "Done. We'll email you when the beta is ready.",
+    "invalid": "Enter a valid email, like name@example.com",
+    "error": "Something went wrong. Please try again in a moment.",
+    "note": "We use your email only to tell you about Fortryn. You can ask us to delete it at any time.",
+    "noteLink": "Read the privacy policy"
   },
-  mock: {
-    status: "Firewall active",
-    statusDetail: "Local VPN · no remote server",
-    appsTitle: "Apps",
-    wifi: "Wi-Fi",
-    mobile: "Mobile",
-    apps: ["Social", "Game", "Shopping", "Browser", "Maps"],
-    summary: "3 apps blocked",
+  "footer": {
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "affiliation": "WhatsApp, YouTube and other names are trademarks of their owners. Fortryn is not affiliated with them.",
+    "rights": "© 2026 Fortryn"
   },
-  pillars: {
-    eyebrow: "Features",
-    title: "Four things, done properly",
-    items: [
-      {
-        title: "Network control",
-        body: "Allow or block internet per app, separately for Wi-Fi and mobile data. Apply one rule to many apps at once.",
-      },
-      {
-        title: "Privacy insight",
-        body: "See which apps connect, when, and which rule applied — with technical details only when you ask for them.",
-      },
-      {
-        title: "Security assessment",
-        body: "Review sensitive permissions, accessibility services, device admins and known stalkerware indicators.",
-      },
-      {
-        title: "Smart automation",
-        body: "Profiles like Work, Sleep and Gaming, so you don't have to change dozens of apps by hand every time.",
-      },
+  "landing": {
+    "c1h": "Every app gets its own hours.",
+    "c1s": "Choose when WhatsApp, YouTube or any app can go online. Outside its hours it stays quiet, and the rest of your phone works as usual.",
+    "c2a": "Airplane mode for",
+    "c2b": ", not your whole phone.",
+    "pre": "",
+    "one": "one app",
+    "c2sr": "Airplane mode for one app, not your whole phone.",
+    "c2s": "Cut the internet for any app in one tap. Your messages arrive when you're ready for them, and calls and maps keep working.",
+    "cta1": "Get early access",
+    "cta2": "See it work",
+    "micro": "The core app is free, and everything stays on your phone.",
+    "ctrl": "Motion pauses when you hover",
+    "pause": "Pause motion",
+    "play": "Play motion",
+    "active": "Active now",
+    "cnt": {
+      "zero": "All apps online",
+      "one": "1 app offline",
+      "two": "2 apps offline",
+      "other": "{n} apps offline"
+    },
+    "scenes": [
+      [
+        "23:00",
+        "WhatsApp sleeps when you do, and wakes up with you.",
+        "Night"
+      ],
+      [
+        "09:00",
+        "Instagram and YouTube stay offline until 5.",
+        "Focus"
+      ],
+      [
+        "18:00",
+        "Work ends at six. So do the work messages.",
+        "After work"
+      ]
     ],
-  },
-  honesty: {
-    eyebrow: "How it works",
-    title: "Honest by design",
-    subtitle:
-      "Fortryn uses Android's built-in VPN service to filter traffic on your device. Here is exactly what that means.",
-    doesTitle: "What Fortryn does",
-    does: [
-      "Filters app traffic locally — nothing is routed to a remote server",
-      "Shows a clear status: active, paused, needs attention or conflicting VPN",
-      "Tells you when a rule could not be applied, and why",
-      "Keeps rules, logs and scan results on your device by default",
+    "pH": "Turning off all your internet to quiet one app?",
+    "pB": "Turn off Wi-Fi and you lose calls and maps with it. Turn on Do Not Disturb and the notifications hide, but the messages still arrive. Android has no off switch for a single app. Fortryn adds one.",
+    "cmp": [
+      [
+        "Wi-Fi off",
+        "Every app drops, calls and maps included"
+      ],
+      [
+        "Do Not Disturb",
+        "Notifications hide, messages still arrive"
+      ],
+      [
+        "Fortryn",
+        "Only the app you picked goes quiet"
+      ]
     ],
-    doesntTitle: "What Fortryn won't claim",
-    doesnt: [
-      "It can't run at the same time as another VPN — Android allows one active VPN",
-      "It doesn't decrypt HTTPS or read the content of your messages",
-      "It isn't a full antivirus, and it never says your phone is \"100% safe\"",
-      "It doesn't need root or accessibility control over other apps",
+    "mH": "The moments you want quiet",
+    "mom": {
+      "sleep": [
+        "23:00–07:00",
+        "WhatsApp sleeps when you do",
+        "From 11pm to 7am, WhatsApp stays offline. You sleep, and read your messages in the morning.",
+        "Sleep mode",
+        "Back at 07:00"
+      ],
+      "focus": [
+        "09:00–17:00",
+        "Focus time",
+        "Instagram and TikTok stay off while you work or study.",
+        "Focus time",
+        "Until 17:00"
+      ],
+      "after": [
+        "18:00",
+        "After work",
+        "Slack and Teams stop when you leave work.",
+        "After work",
+        "Back at 09:00"
+      ],
+      "data": [
+        "Wi-Fi",
+        "Data saving",
+        "YouTube and Netflix on Wi-Fi only, so your mobile data goes to what matters.",
+        "Mobile data",
+        "On Wi-Fi: all apps"
+      ],
+      "roam": [
+        "Roaming",
+        "Abroad",
+        "Abroad, keep maps and messages online and switch off the rest.",
+        "Abroad",
+        "On Wi-Fi: all apps"
+      ],
+      "privacy": [
+        "Always",
+        "Privacy",
+        "A flashlight app has no reason to go online. Switch it off.",
+        "Always offline",
+        "They don't need it"
+      ],
+      "kids": [
+        "Offline",
+        "Kids",
+        "Your kid's games play offline.",
+        "Kid's phone",
+        "Games play offline"
+      ]
+    },
+    "sH": "Three steps, then forget about it",
+    "sSub": "Setup takes under a minute.",
+    "steps": [
+      "Install Fortryn and allow it once.",
+      "Flip the switch of the app you want quiet.",
+      "Pick the hours. Fortryn flips the switch on time, every day."
     ],
-  },
-  security: {
-    eyebrow: "Security assessment",
-    title: "Indicators, not verdicts",
-    subtitle:
-      "Every finding explains why it matters, what was checked, and what could not be checked. Nothing is deleted or revoked automatically.",
-    checks: [
-      { title: "Known stalkerware", body: "Package and signature matched against a trusted, regularly updated list." },
-      { title: "Sensitive permissions", body: "Location, camera, microphone, SMS, contacts — and which apps hold them." },
-      { title: "Accessibility services", body: "Enabled services and what they are able to do, without assuming bad intent." },
-      { title: "Device admin", body: "Apps with admin or owner rights, and what that allows them to control." },
-      { title: "Special access", body: "Notification access, draw over apps and usage access, in context." },
-      { title: "Install source", body: "Sideloaded or hidden apps worth a second look." },
+    "s1t": "Welcome to Fortryn",
+    "s1p": "Let Fortryn cut the internet for the apps you choose.",
+    "allow": "Allow",
+    "s3t": "Sleep mode",
+    "from": "Quiet from",
+    "until": "Until",
+    "every": "Every day",
+    "beta": "Beta",
+    "cH": "Is anyone watching you through your phone?",
+    "cB": "Coming to Fortryn: a checkup that shows which apps hold sensitive access, like location, microphone and messages, and explains what to do, in plain words.",
+    "cTitle": "Phone checkup",
+    "sample": "Example",
+    "perms": [
+      "Location",
+      "Microphone",
+      "Messages",
+      "Accessibility"
     ],
-    note: "A match is a signal to review. No match does not mean your phone is clean.",
-  },
-  plans: {
-    eyebrow: "Plans",
-    title: "Core protection stays free",
-    subtitle: "Pro will add advanced control. Pricing will be announced at launch.",
-    feature: "Feature",
-    free: "Free",
-    pro: "Pro",
-    rows: [
-      { feature: "Per-app firewall", free: "Included", pro: "Included" },
-      { feature: "Wi-Fi / mobile rules", free: "Included", pro: "Included" },
-      { feature: "Diagnostics", free: "Included", pro: "Included" },
-      { feature: "Bulk rules & filters", free: "Basic", pro: "Advanced" },
-      { feature: "Profiles & schedules", free: "Limited", pro: "Full" },
-      { feature: "Traffic log", free: "Summary", pro: "Full history" },
-      { feature: "Security assessment", free: "Core checks", pro: "Advanced reports" },
+    "apps": {
+      "zero": "0 apps",
+      "one": "1 app",
+      "two": "2 apps",
+      "other": "{n} apps"
+    },
+    "tH": "Your settings never leave your phone",
+    "trust": [
+      [
+        "On your phone only",
+        "Your rules and schedules are saved on your phone and never sent to a server."
+      ],
+      [
+        "No account",
+        "Install and start."
+      ],
+      [
+        "No ads",
+        "A calm experience, never interrupted by ads."
+      ],
+      [
+        "No root",
+        "Works on your phone as it is, with no system changes."
+      ]
     ],
-    adsNote:
-      "No ads in Fortryn. Your app list and traffic are never shared with advertisers.",
-  },
-  waitlist: {
-    eyebrow: "Early access",
-    title: "Be the first to try Fortryn",
-    subtitle: "Leave your email and we'll tell you when the beta opens. One email at launch — no spam.",
-    label: "Email address",
-    placeholder: "you@example.com",
-    button: "Join",
-    sending: "Joining…",
-    success: "You're on the list. We'll email you when Fortryn is ready.",
-    invalid: "Please enter a valid email address.",
-    error: "Something went wrong. Please try again in a moment.",
-    note: "We only use your email to tell you about Fortryn. You can ask us to delete it at any time. See our privacy policy.",
-  },
-  faq: {
-    eyebrow: "FAQ",
-    title: "Questions, answered plainly",
-    items: [
-      {
-        q: "Why does Fortryn use a VPN?",
-        a: "Android's VPN service is the only way to filter app traffic without root. Fortryn's VPN is local: traffic is filtered on your phone and is not sent to any Fortryn server.",
-      },
-      {
-        q: "Can I use Fortryn with my other VPN?",
-        a: "No. Android allows only one active VPN at a time. Fortryn checks for this before starting and tells you clearly instead of silently replacing your VPN.",
-      },
-      {
-        q: "Will it drain my battery?",
-        a: "Basic blocking is light. Detailed logging costs more, so it's optional and you control how long logs are kept.",
-      },
-      {
-        q: "Why did the firewall stop on my phone?",
-        a: "Some manufacturers restrict background services. Fortryn detects when protection stops, explains the likely cause and shows the steps for your device.",
-      },
-      {
-        q: "Does Fortryn need an account?",
-        a: "No. The core features work without an account, and your data stays on your device.",
-      },
+    "plH": "The essentials are free. Pro gives you finer control over each app.",
+    "free": "Free",
+    "freeP": "For everyone",
+    "pro": "Pro",
+    "proP": "Price announced before launch",
+    "freeL": [
+      "A switch for every app",
+      "Separate Wi-Fi and mobile data rules",
+      "Simple schedules, like Sleep mode",
+      "A notifications button for every app"
     ],
-  },
-  footer: {
-    privacy: "Privacy policy",
-    tagline: "Your apps. Your network. Your control.",
-    principles: "Local-first · No account required · No traffic content inspection",
-    rights: "© 2026 Fortryn. All rights reserved.",
-  },
+    "proL": [
+      "Everything in Free",
+      "Hours for each app: for example, WhatsApp goes online from 9 to 12 only, then switches off by itself",
+      "“Clean your notifications”: go through your apps one by one",
+      "A monthly notifications review",
+      "Phone checkup (beta): see which apps hold sensitive access"
+    ],
+    "fH": "Questions before you start",
+    "qa": [
+      [
+        "Why does Fortryn ask for VPN permission?",
+        "It's the way Android lets an app cut one app's internet without root. Everything happens on your phone and goes through no server."
+      ],
+      [
+        "Will it drain my battery?",
+        "Only the apps you block pass through Fortryn. The rest of your phone skips it entirely, so there's little work for it to do."
+      ],
+      [
+        "Will I miss an important message?",
+        "You choose the apps and the hours, and you can switch any app back on in one tap."
+      ],
+      [
+        "Does it work with my other VPN?",
+        "Android runs one VPN at a time. Fortryn tells you before it starts, and never replaces yours without asking."
+      ],
+      [
+        "Do I need an account?",
+        "No. Install and start."
+      ]
+    ],
+    "zH": "Try your first quiet night.",
+    "zB": "Leave your email and we'll send you the beta link when it's ready."
+  }
 };
 
 export type Dictionary = typeof en;

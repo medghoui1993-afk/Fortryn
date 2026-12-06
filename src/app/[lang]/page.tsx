@@ -1,231 +1,262 @@
 import { notFound } from "next/navigation";
-import type { ReactNode } from "react";
-import { isLocale } from "@/i18n/config";
+import { dirFor, isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { WaitlistForm } from "@/components/waitlist-form";
-import { PhoneMock } from "@/components/phone-mock";
-import {
-  CheckIcon,
-  EyeIcon,
-  InfoIcon,
-  NetworkIcon,
-  PlayIcon,
-  ShieldCheckIcon,
-  SparkIcon,
-  XIcon,
-} from "@/components/icons";
-
-const pillarIcons = [NetworkIcon, EyeIcon, ShieldCheckIcon, SparkIcon];
-
-function SectionHeading({ eyebrow, title, subtitle }: { eyebrow: string; title: string; subtitle?: string }) {
-  return (
-    <div className="mx-auto max-w-2xl text-center">
-      <p className="text-sm font-semibold tracking-wide text-accent">{eyebrow}</p>
-      <h2 className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">{title}</h2>
-      {subtitle && <p className="mt-4 text-lg leading-relaxed text-pretty text-muted">{subtitle}</p>}
-    </div>
-  );
-}
-
-function Section({ id, children, muted }: { id: string; children: ReactNode; muted?: boolean }) {
-  return (
-    <section id={id} className={`py-20 sm:py-28 ${muted ? "bg-surface-muted/60" : ""}`}>
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">{children}</div>
-    </section>
-  );
-}
+import { Hero } from "@/components/landing/hero";
+import { Moments } from "@/components/landing/moments";
+import { ToggleSwitch } from "@/components/landing/toggle-switch";
+import { AppBadge, Icon, Logo } from "@/components/landing/bits";
+import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
-  const t = await getDictionary(lang);
+  const d = await getDictionary(lang);
+  const t = d.landing;
+  const rtl = dirFor(lang) === "rtl";
+
+  // Problem section: which of [WhatsApp, YouTube, Maps, Calls] stay online per approach.
+  const states = [
+    [0, 0, 0, 0],
+    [1, 1, 1, 1],
+    [0, 1, 1, 1],
+  ];
+  const minis = ["wa", "yt", "mp", "call"] as const;
+  const counts = [4, 2, 1, 1];
 
   return (
-    <>
-      <SiteHeader lang={lang} nav={t.nav} />
+    <div className="lp lp-root">
+      <SiteHeader lang={lang} nav={d.nav} />
 
       <main>
-        {/* Hero */}
-        <section className="relative overflow-hidden">
-          <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pt-16 pb-20 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:pt-24 lg:pb-28">
-            <div className="text-center lg:text-start">
-              <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
-                <span className="size-1.5 rounded-full bg-accent" />
-                {t.hero.badge}
-              </span>
-              <h1 className="mt-6 text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
-                {t.hero.title}
-              </h1>
-              <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-pretty text-muted lg:mx-0">
-                {t.hero.subtitle}
-              </p>
-              <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
-                <a
-                  href="#waitlist"
-                  className="inline-flex items-center rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-opacity hover:opacity-90"
-                >
-                  {t.hero.waitlistCta}
-                </a>
-                <a
-                  href="#how-it-works"
-                  className="inline-flex items-center rounded-full border border-border bg-surface px-6 py-3 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
-                >
-                  {t.hero.secondary}
-                </a>
-              </div>
-              <p className="mt-5 flex items-center justify-center gap-2 text-sm text-muted lg:justify-start">
-                <PlayIcon className="size-4" />
-                {t.hero.primary}
-              </p>
-              <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted lg:justify-start">
-                {t.hero.trust.map((item) => (
-                  <li key={item} className="flex items-center gap-1.5">
-                    <CheckIcon className="size-4 text-accent" />
-                    {item}
-                  </li>
-                ))}
-              </ul>
+        <Hero t={t} lang={lang} ctaHref="#join" />
+
+        <section className="band">
+          <div className="in split">
+            <div>
+              <h2>{t.pH}</h2>
+              <p className="lede">{t.pB}</p>
             </div>
-            <PhoneMock dict={t.mock} />
+            <div className="cmp">
+              {t.cmp.map(([b, p], r) => (
+                <div key={b} className={`cmprow${r === 2 ? " me" : ""}`}>
+                  <b>{b}</b>
+                  <p>{p}</p>
+                  <div className="dots4" aria-hidden="true">
+                    {minis.map((k, j) => (
+                      <span
+                        key={k}
+                        className={`mini${states[r][j] ? "" : " x"}`}
+                        style={{ background: k === "call" ? "#34A853" : APPS[k][1] }}
+                      >
+                        {k === "call" ? (
+                          <svg viewBox="0 0 24 24" fill="#fff">
+                            <path d={CALL_PATH} />
+                          </svg>
+                        ) : (
+                          APPS[k][2]
+                        )}
+                        <i />
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
-        {/* Pillars */}
-        <Section id="features" muted>
-          <SectionHeading eyebrow={t.pillars.eyebrow} title={t.pillars.title} />
-          <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {t.pillars.items.map((item, i) => {
-              const Icon = pillarIcons[i];
-              return (
-                <article key={item.title} className="rounded-2xl border border-border bg-surface p-6">
-                  <span className="grid size-11 place-items-center rounded-xl bg-accent-soft text-accent">
-                    <Icon className="size-5" />
+        <Moments t={t} lang={lang} rtl={rtl} />
+
+        <section className="band" id="how">
+          <div className="in">
+            <h2>{t.sH}</h2>
+            <p className="lede">{t.sSub}</p>
+            <div className="steps">
+              <div className="step">
+                <div className="stepvis">
+                  <div className="mphone">
+                    <div className="mscreen welcome">
+                      <Logo id="st" />
+                      <span className="mt">{t.s1t}</span>
+                      <span className="mp">{t.s1p}</span>
+                      <span className="allow" aria-hidden="true">
+                        {t.allow}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <p className="steptxt">
+                  <span className="stepnum">1</span>
+                  <span>{t.steps[0]}</span>
+                </p>
+              </div>
+              <div className="step">
+                <div className="stepvis">
+                  <div className="mphone">
+                    <div className="mscreen">
+                      {(
+                        [
+                          ["wa", false],
+                          ["yt", true],
+                          ["ig", true],
+                          ["mp", true],
+                        ] as [AppKey, boolean][]
+                      ).map(([k, on]) => (
+                        <div key={k} className="mrow">
+                          <AppBadge k={k} />
+                          <b>{appName(k, lang)}</b>
+                          <ToggleSwitch initial={on} label={appName(k, lang)} />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+                <p className="steptxt">
+                  <span className="stepnum">2</span>
+                  <span>{t.steps[1]}</span>
+                </p>
+              </div>
+              <div className="step">
+                <div className="stepvis">
+                  <div className="mphone">
+                    <div className="mscreen">
+                      <span className="mt">{t.s3t}</span>
+                      <div className="times">
+                        <div className="time">
+                          {t.from}
+                          <b>23:00</b>
+                        </div>
+                        <div className="time">
+                          {t.until}
+                          <b>07:00</b>
+                        </div>
+                      </div>
+                      <span className="daychip">{t.every}</span>
+                      <div className="appchips">
+                        {(["wa", "yt", "ig"] as AppKey[]).map((k) => (
+                          <AppBadge key={k} k={k} />
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p className="steptxt">
+                  <span className="stepnum">3</span>
+                  <span>{t.steps[2]}</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="band check">
+          <div className="in split">
+            <div>
+              <span className="beta">{t.beta}</span>
+              <h2>{t.cH}</h2>
+              <p className="lede">{t.cB}</p>
+            </div>
+            <div className="ccard">
+              <div className="chead">
+                <Icon k="root" />
+                <b>{t.cTitle}</b>
+                <small>{t.sample}</small>
+              </div>
+              {t.perms.map((p, n) => (
+                <div key={p} className="crow">
+                  <span className="ct">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d={PERM_PATHS[n]} />
+                    </svg>
                   </span>
-                  <h3 className="mt-5 text-lg font-semibold">{item.title}</h3>
-                  <p className="mt-2 leading-relaxed text-muted">{item.body}</p>
-                </article>
-              );
-            })}
-          </div>
-        </Section>
-
-        {/* Honesty */}
-        <Section id="how-it-works">
-          <SectionHeading eyebrow={t.honesty.eyebrow} title={t.honesty.title} subtitle={t.honesty.subtitle} />
-          <div className="mt-14 grid gap-5 md:grid-cols-2">
-            <div className="rounded-2xl border border-border bg-surface p-7">
-              <h3 className="text-lg font-semibold">{t.honesty.doesTitle}</h3>
-              <ul className="mt-5 space-y-4">
-                {t.honesty.does.map((item) => (
-                  <li key={item} className="flex gap-3">
-                    <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-accent-soft text-accent">
-                      <CheckIcon className="size-3.5" />
-                    </span>
-                    <span className="leading-relaxed">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="rounded-2xl border border-border bg-surface p-7">
-              <h3 className="text-lg font-semibold">{t.honesty.doesntTitle}</h3>
-              <ul className="mt-5 space-y-4">
-                {t.honesty.doesnt.map((item) => (
-                  <li key={item} className="flex gap-3">
-                    <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-surface-muted text-muted">
-                      <XIcon className="size-3.5" />
-                    </span>
-                    <span className="leading-relaxed text-muted">{item}</span>
-                  </li>
-                ))}
-              </ul>
+                  <b>{p}</b>
+                  <span>{plural(t.apps, counts[n])}</span>
+                </div>
+              ))}
             </div>
           </div>
-        </Section>
+        </section>
 
-        {/* Security */}
-        <Section id="security" muted>
-          <SectionHeading eyebrow={t.security.eyebrow} title={t.security.title} subtitle={t.security.subtitle} />
-          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {t.security.checks.map((check) => (
-              <article key={check.title} className="rounded-2xl border border-border bg-surface p-6">
-                <h3 className="flex items-center gap-2 font-semibold">
-                  <ShieldCheckIcon className="size-5 text-accent" />
-                  {check.title}
-                </h3>
-                <p className="mt-2 leading-relaxed text-muted">{check.body}</p>
-              </article>
-            ))}
-          </div>
-          <p className="mx-auto mt-8 flex max-w-2xl items-start gap-3 rounded-2xl bg-warn-soft px-5 py-4 text-sm leading-relaxed">
-            <InfoIcon className="mt-0.5 size-5 shrink-0 text-warn" />
-            {t.security.note}
-          </p>
-        </Section>
-
-        {/* Plans */}
-        <Section id="plans">
-          <SectionHeading eyebrow={t.plans.eyebrow} title={t.plans.title} subtitle={t.plans.subtitle} />
-          <div className="mx-auto mt-14 max-w-3xl overflow-x-auto rounded-2xl border border-border bg-surface">
-            <table className="w-full text-start text-sm">
-              <thead>
-                <tr className="border-b border-border">
-                  <th scope="col" className="px-5 py-4 text-start font-medium text-muted">
-                    {t.plans.feature}
-                  </th>
-                  <th scope="col" className="px-5 py-4 text-start text-base font-semibold">
-                    {t.plans.free}
-                  </th>
-                  <th scope="col" className="px-5 py-4 text-start text-base font-semibold text-accent">
-                    {t.plans.pro}
-                  </th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border">
-                {t.plans.rows.map((row) => (
-                  <tr key={row.feature}>
-                    <th scope="row" className="px-5 py-3.5 text-start font-medium">
-                      {row.feature}
-                    </th>
-                    <td className="px-5 py-3.5 text-muted">{row.free}</td>
-                    <td className="px-5 py-3.5">{row.pro}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted">{t.plans.adsNote}</p>
-        </Section>
-
-        {/* Waitlist */}
-        <Section id="waitlist">
-          <div className="rounded-3xl border border-border bg-surface px-6 py-14 sm:px-12">
-            <SectionHeading eyebrow={t.waitlist.eyebrow} title={t.waitlist.title} subtitle={t.waitlist.subtitle} />
-            <div className="mt-10">
-              <WaitlistForm lang={lang} t={t.waitlist} />
+        <section className="band trust">
+          <div className="in">
+            <h2>{t.tH}</h2>
+            <div className="tgrid">
+              {t.trust.map(([b, p], n) => (
+                <div key={b} className="titem">
+                  <Icon k={(["local", "account", "ads", "root"] as const)[n]} />
+                  <b>{b}</b>
+                  <p>{p}</p>
+                </div>
+              ))}
             </div>
           </div>
-        </Section>
+        </section>
 
-        {/* FAQ */}
-        <Section id="faq" muted>
-          <SectionHeading eyebrow={t.faq.eyebrow} title={t.faq.title} />
-          <div className="mx-auto mt-12 max-w-3xl space-y-3">
-            {t.faq.items.map((item) => (
-              <details key={item.q} className="group rounded-2xl border border-border bg-surface px-6 py-5">
-                <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium">
-                  {item.q}
-                  <span className="text-xl leading-none text-muted transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p className="mt-3 leading-relaxed text-muted">{item.a}</p>
-              </details>
-            ))}
+        <section className="band" id="pricing">
+          <div className="in">
+            <h2>{t.plH}</h2>
+            <div className="plans">
+              <div className="plan">
+                <h3>{t.free}</h3>
+                <p className="price">{t.freeP}</p>
+                <ul>
+                  {t.freeL.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+                <a className="btn btn-g" href="#join">
+                  {t.cta1}
+                </a>
+              </div>
+              <div className="plan pro">
+                <h3>{t.pro}</h3>
+                <p className="price">{t.proP}</p>
+                <div className="prorow">
+                  <AppBadge k="wa" />
+                  <b>{appName("wa", lang)}</b>
+                  <span className="timer">09:00–12:00</span>
+                </div>
+                <ul>
+                  {t.proL.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+                <a className="btn btn-p" href="#join">
+                  {t.cta1}
+                </a>
+              </div>
+            </div>
           </div>
-        </Section>
+        </section>
+
+        <section className="band" id="faq">
+          <div className="in faq">
+            <h2>{t.fH}</h2>
+            <div className="qa">
+              {t.qa.map(([q, a], n) => (
+                <details key={q} open={n === 0}>
+                  <summary>{q}</summary>
+                  <p>{a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="band final" id="join">
+          <span className="moonc" aria-hidden="true" />
+          <div className="in">
+            <h2>{t.zH}</h2>
+            <p className="lede">{t.zB}</p>
+            <WaitlistForm lang={lang} t={d.waitlist} />
+          </div>
+        </section>
       </main>
 
-      <SiteFooter lang={lang} footer={t.footer} />
-    </>
+      <SiteFooter lang={lang} footer={d.footer} />
+    </div>
   );
 }

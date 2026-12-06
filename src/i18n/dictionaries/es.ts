@@ -1,159 +1,237 @@
+// Generated from the approved landing-v2 prototype copy; edit here from now on.
 import type { Dictionary } from "./en";
 
 const es: Dictionary = {
-  meta: {
-    title: "Fortryn — Firewall y privacidad para Android, sin root",
-    description:
-      "Elige qué apps pueden acceder a internet, entiende tus conexiones y revisa indicadores de seguridad claros. Un firewall local para Android, sin root.",
+  "meta": {
+    "title": "Fortryn: modo avión para una app, no para todo el teléfono",
+    "description": "Elige cuándo puede conectarse cada app de tu teléfono Android. Fortryn corta internet a las apps que elijas, en las horas que fijes, y tus ajustes se quedan en tu teléfono."
   },
-  nav: {
-    features: "Funciones",
-    honesty: "Cómo funciona",
-    security: "Seguridad",
-    plans: "Planes",
-    faq: "Preguntas",
-    language: "Idioma",
+  "nav": {
+    "how": "Cómo funciona",
+    "moments": "Cuándo usarlo",
+    "pricing": "Precios",
+    "faq": "Preguntas",
+    "cta": "Acceso anticipado",
+    "language": "Idioma"
   },
-  hero: {
-    badge: "Android · Sin root",
-    title: "Tus apps. Tu red. Tu control.",
-    subtitle:
-      "Fortryn es un firewall local para Android. Elige qué apps pueden acceder a internet, ve qué está bloqueado y qué no, y revisa indicadores de seguridad en lenguaje sencillo.",
-    primary: "Próximamente en Google Play",
-    waitlistCta: "Únete a la lista de espera",
-    secondary: "Descubre Fortryn",
-    trust: ["Sin root", "Sin cuenta", "Tus datos se quedan en tu teléfono"],
+  "waitlist": {
+    "label": "Tu correo",
+    "placeholder": "nombre@ejemplo.com",
+    "button": "Consigue acceso anticipado",
+    "sending": "Enviando…",
+    "success": "Listo. Te escribiremos cuando la beta esté lista.",
+    "invalid": "Escribe un correo válido, como nombre@ejemplo.com",
+    "error": "Algo salió mal. Inténtalo de nuevo en un momento.",
+    "note": "Solo usamos tu correo para informarte sobre Fortryn. Puedes pedir que lo borremos en cualquier momento.",
+    "noteLink": "Leer la política de privacidad"
   },
-  mock: {
-    status: "Firewall activo",
-    statusDetail: "VPN local · sin servidor remoto",
-    appsTitle: "Apps",
-    wifi: "Wi-Fi",
-    mobile: "Móvil",
-    apps: ["Social", "Juego", "Compras", "Navegador", "Mapas"],
-    summary: "3 apps bloqueadas",
+  "footer": {
+    "privacy": "Privacidad",
+    "contact": "Contacto",
+    "affiliation": "WhatsApp, YouTube y los demás nombres son marcas de sus propietarios. Fortryn no está afiliado a ellas.",
+    "rights": "© 2026 Fortryn"
   },
-  pillars: {
-    eyebrow: "Funciones",
-    title: "Cuatro cosas, bien hechas",
-    items: [
-      {
-        title: "Control de red",
-        body: "Permite o bloquea internet por app, por separado en Wi-Fi y datos móviles. Aplica una regla a muchas apps a la vez.",
-      },
-      {
-        title: "Visibilidad de privacidad",
-        body: "Mira qué apps se conectan, cuándo y qué regla se aplicó — con detalles técnicos solo cuando los pidas.",
-      },
-      {
-        title: "Evaluación de seguridad",
-        body: "Revisa permisos sensibles, servicios de accesibilidad, administradores del dispositivo e indicadores de stalkerware conocido.",
-      },
-      {
-        title: "Automatización inteligente",
-        body: "Perfiles como Trabajo, Dormir o Juegos, para no cambiar decenas de apps a mano cada vez.",
-      },
+  "landing": {
+    "c1h": "Cada app tiene su horario.",
+    "c1s": "Elige cuándo WhatsApp, YouTube o cualquier app puede conectarse. Fuera de su horario se queda en silencio, y el resto del teléfono funciona como siempre.",
+    "c2a": "Modo avión para",
+    "c2b": ", no para todo el teléfono.",
+    "pre": "",
+    "one": "una app",
+    "c2sr": "Modo avión para una app, no para todo el teléfono.",
+    "c2s": "Corta internet a cualquier app con un toque. Tus mensajes llegan cuando estás listo, y las llamadas y los mapas siguen funcionando.",
+    "cta1": "Consigue acceso anticipado",
+    "cta2": "Míralo en acción",
+    "micro": "La app básica es gratis, y todo se queda en tu teléfono.",
+    "ctrl": "La animación se detiene al pasar el ratón",
+    "pause": "Pausar animación",
+    "play": "Reanudar animación",
+    "active": "Activo",
+    "cnt": {
+      "zero": "Todas las apps conectadas",
+      "one": "1 app sin conexión",
+      "two": "2 apps sin conexión",
+      "other": "{n} apps sin conexión"
+    },
+    "scenes": [
+      [
+        "23:00",
+        "WhatsApp duerme cuando tú duermes, y despierta contigo.",
+        "Noche"
+      ],
+      [
+        "09:00",
+        "Instagram y YouTube sin conexión hasta las 17:00.",
+        "Concentración"
+      ],
+      [
+        "18:00",
+        "El trabajo termina a las seis. Los mensajes del trabajo, también.",
+        "Después del trabajo"
+      ]
     ],
-  },
-  honesty: {
-    eyebrow: "Cómo funciona",
-    title: "Honesto por diseño",
-    subtitle:
-      "Fortryn usa el servicio VPN integrado de Android para filtrar el tráfico en tu dispositivo. Esto es exactamente lo que significa.",
-    doesTitle: "Lo que hace Fortryn",
-    does: [
-      "Filtra el tráfico de las apps localmente — nada se envía a un servidor remoto",
-      "Muestra un estado claro: activo, en pausa, requiere atención o conflicto de VPN",
-      "Te avisa cuando una regla no se pudo aplicar, y por qué",
-      "Guarda por defecto las reglas, registros y resultados en tu dispositivo",
+    "pH": "¿Apagas todo internet para silenciar una sola app?",
+    "pB": "Apagas el Wi-Fi y pierdes también las llamadas y los mapas. Activas No molestar y se ocultan las notificaciones, pero los mensajes siguen llegando. Android no tiene un interruptor para una sola app. Fortryn lo añade.",
+    "cmp": [
+      [
+        "Wi-Fi apagado",
+        "Todas las apps se cortan, llamadas y mapas incluidos"
+      ],
+      [
+        "No molestar",
+        "Se ocultan las notificaciones, los mensajes llegan igual"
+      ],
+      [
+        "Fortryn",
+        "Solo se silencia la app que elegiste"
+      ]
     ],
-    doesntTitle: "Lo que Fortryn no promete",
-    doesnt: [
-      "No puede funcionar a la vez que otra VPN — Android permite una sola VPN activa",
-      "No descifra HTTPS ni lee el contenido de tus mensajes",
-      "No es un antivirus completo, y nunca dirá que tu teléfono es «100 % seguro»",
-      "No necesita root ni control de accesibilidad sobre otras apps",
+    "mH": "Los momentos en los que quieres calma",
+    "mom": {
+      "sleep": [
+        "23:00–07:00",
+        "WhatsApp duerme contigo",
+        "De 23:00 a 07:00, WhatsApp sin conexión. Duermes y lees los mensajes por la mañana.",
+        "Modo noche",
+        "Vuelven a las 07:00"
+      ],
+      "focus": [
+        "09:00–17:00",
+        "Tiempo de concentración",
+        "Instagram y TikTok apagados mientras trabajas o estudias.",
+        "Concentración",
+        "Hasta las 17:00"
+      ],
+      "after": [
+        "18:00",
+        "Después del trabajo",
+        "Slack y Teams se detienen cuando sales del trabajo.",
+        "Fin de jornada",
+        "Vuelven a las 09:00"
+      ],
+      "data": [
+        "Wi-Fi",
+        "Ahorro de datos",
+        "YouTube y Netflix solo con Wi-Fi, y tus datos móviles quedan para lo importante.",
+        "Datos móviles",
+        "Con Wi-Fi: todas"
+      ],
+      "roam": [
+        "Roaming",
+        "De viaje",
+        "En el extranjero, deja conectados los mapas y los mensajes, y apaga el resto.",
+        "De viaje",
+        "Con Wi-Fi: todas"
+      ],
+      "privacy": [
+        "Siempre",
+        "Privacidad",
+        "Una app de linterna no tiene por qué conectarse. Apágala.",
+        "Siempre sin conexión",
+        "No lo necesitan"
+      ],
+      "kids": [
+        "Sin conexión",
+        "Niños",
+        "Los juegos de tu hijo funcionan sin conexión.",
+        "Móvil del niño",
+        "Juegos sin conexión"
+      ]
+    },
+    "sH": "Tres pasos, y te olvidas",
+    "sSub": "Se configura en menos de un minuto.",
+    "steps": [
+      "Instala Fortryn y dale permiso una vez.",
+      "Desliza el interruptor de la app que quieres silenciar.",
+      "Elige las horas. Fortryn mueve el interruptor cada día, a su hora."
     ],
-  },
-  security: {
-    eyebrow: "Evaluación de seguridad",
-    title: "Indicadores, no veredictos",
-    subtitle:
-      "Cada resultado explica por qué importa, qué se revisó y qué no se pudo revisar. Nada se elimina ni se revoca automáticamente.",
-    checks: [
-      { title: "Stalkerware conocido", body: "Paquete y firma comparados con una lista fiable y actualizada con frecuencia." },
-      { title: "Permisos sensibles", body: "Ubicación, cámara, micrófono, SMS, contactos — y qué apps los tienen." },
-      { title: "Servicios de accesibilidad", body: "Servicios activados y lo que pueden hacer, sin suponer malas intenciones." },
-      { title: "Administrador del dispositivo", body: "Apps con permisos de administrador o propietario, y lo que pueden controlar." },
-      { title: "Accesos especiales", body: "Acceso a notificaciones, superposición y uso de apps, en contexto." },
-      { title: "Origen de instalación", body: "Apps instaladas fuera de la tienda u ocultas que merecen una segunda mirada." },
+    "s1t": "Te damos la bienvenida",
+    "s1p": "Permite que Fortryn corte internet a las apps que elijas.",
+    "allow": "Permitir",
+    "s3t": "Modo noche",
+    "from": "Silencio desde",
+    "until": "Hasta",
+    "every": "Todos los días",
+    "beta": "Beta",
+    "cH": "¿Alguien te vigila a través de tu teléfono?",
+    "cB": "Pronto en Fortryn: una revisión que muestra qué apps tienen accesos sensibles, como la ubicación, el micrófono o los mensajes, y te explica qué hacer, con palabras sencillas.",
+    "cTitle": "Revisión del teléfono",
+    "sample": "Ejemplo",
+    "perms": [
+      "Ubicación",
+      "Micrófono",
+      "Mensajes",
+      "Accesibilidad"
     ],
-    note: "Una coincidencia es una señal para revisar. Que no haya coincidencias no significa que tu teléfono esté limpio.",
-  },
-  plans: {
-    eyebrow: "Planes",
-    title: "La protección esencial sigue siendo gratis",
-    subtitle: "Pro añadirá control avanzado. Los precios se anunciarán en el lanzamiento.",
-    feature: "Función",
-    free: "Gratis",
-    pro: "Pro",
-    rows: [
-      { feature: "Firewall por app", free: "Incluido", pro: "Incluido" },
-      { feature: "Reglas Wi-Fi / móvil", free: "Incluido", pro: "Incluido" },
-      { feature: "Diagnóstico", free: "Incluido", pro: "Incluido" },
-      { feature: "Reglas en bloque y filtros", free: "Básico", pro: "Avanzado" },
-      { feature: "Perfiles y horarios", free: "Limitado", pro: "Completo" },
-      { feature: "Registro de tráfico", free: "Resumen", pro: "Historial completo" },
-      { feature: "Evaluación de seguridad", free: "Comprobaciones básicas", pro: "Informes avanzados" },
+    "apps": {
+      "zero": "0 apps",
+      "one": "1 app",
+      "two": "2 apps",
+      "other": "{n} apps"
+    },
+    "tH": "Tus ajustes nunca salen de tu teléfono",
+    "trust": [
+      [
+        "Solo en tu teléfono",
+        "Tus reglas y horarios se guardan en tu teléfono y nunca van a un servidor."
+      ],
+      [
+        "Sin cuenta",
+        "Instala y empieza."
+      ],
+      [
+        "Sin anuncios",
+        "Una experiencia tranquila, sin anuncios que la interrumpan."
+      ],
+      [
+        "Sin root",
+        "Funciona en tu teléfono tal como está, sin modificar el sistema."
+      ]
     ],
-    adsNote:
-      "Fortryn no tiene anuncios. Tu lista de apps y tu tráfico nunca se comparten con anunciantes.",
-  },
-  waitlist: {
-    eyebrow: "Acceso anticipado",
-    title: "Sé de los primeros en probar Fortryn",
-    subtitle: "Deja tu correo y te avisaremos cuando abra la beta. Un solo correo en el lanzamiento — sin spam.",
-    label: "Correo electrónico",
-    placeholder: "tu@ejemplo.com",
-    button: "Unirme",
-    sending: "Enviando…",
-    success: "Ya estás en la lista. Te escribiremos cuando Fortryn esté listo.",
-    invalid: "Introduce un correo electrónico válido.",
-    error: "Algo salió mal. Inténtalo de nuevo en un momento.",
-    note: "Solo usamos tu correo para informarte sobre Fortryn. Puedes pedirnos que lo eliminemos en cualquier momento. Consulta nuestra política de privacidad.",
-  },
-  faq: {
-    eyebrow: "Preguntas",
-    title: "Respuestas claras",
-    items: [
-      {
-        q: "¿Por qué Fortryn usa una VPN?",
-        a: "El servicio VPN de Android es la única forma de filtrar el tráfico de las apps sin root. La VPN de Fortryn es local: el tráfico se filtra en tu teléfono y no se envía a ningún servidor de Fortryn.",
-      },
-      {
-        q: "¿Puedo usar Fortryn con mi otra VPN?",
-        a: "No. Android solo permite una VPN activa a la vez. Fortryn lo comprueba antes de iniciarse y te avisa con claridad, en lugar de reemplazar tu VPN sin decírtelo.",
-      },
-      {
-        q: "¿Gastará mi batería?",
-        a: "El bloqueo básico es ligero. El registro detallado consume más, por eso es opcional y tú decides cuánto tiempo se guarda.",
-      },
-      {
-        q: "¿Por qué se detuvo el firewall en mi teléfono?",
-        a: "Algunos fabricantes limitan los servicios en segundo plano. Fortryn detecta cuándo se detiene la protección, explica la causa probable y muestra los pasos para tu dispositivo.",
-      },
-      {
-        q: "¿Fortryn necesita una cuenta?",
-        a: "No. Las funciones principales funcionan sin cuenta y tus datos se quedan en tu dispositivo.",
-      },
+    "plH": "Lo esencial es gratis. Pro te da un control más fino de cada app.",
+    "free": "Gratis",
+    "freeP": "Para todos",
+    "pro": "Pro",
+    "proP": "Precio anunciado antes del lanzamiento",
+    "freeL": [
+      "Un interruptor para cada app",
+      "Reglas separadas para Wi-Fi y datos móviles",
+      "Horarios sencillos, como el modo noche",
+      "Un botón de notificaciones para cada app"
     ],
-  },
-  footer: {
-    privacy: "Política de privacidad",
-    tagline: "Tus apps. Tu red. Tu control.",
-    principles: "Local primero · Sin cuenta · Sin inspección del contenido del tráfico",
-    rights: "© 2026 Fortryn. Todos los derechos reservados.",
-  },
+    "proL": [
+      "Todo lo de Gratis",
+      "Horarios para cada app: por ejemplo, WhatsApp se conecta solo de 9 a 12 y luego se apaga solo",
+      "«Limpia tus notificaciones»: repasa tus apps una por una",
+      "Una revisión mensual de notificaciones",
+      "Revisión del teléfono (beta): mira qué apps tienen accesos sensibles"
+    ],
+    "fH": "Preguntas antes de empezar",
+    "qa": [
+      [
+        "¿Por qué Fortryn pide permiso de VPN?",
+        "Es la forma que ofrece Android para cortar internet a una sola app sin root. Todo ocurre en tu teléfono y no pasa por ningún servidor."
+      ],
+      [
+        "¿Gasta mucha batería?",
+        "Solo las apps que bloqueas pasan por Fortryn. El resto del teléfono no pasa por él, así que tiene poco trabajo."
+      ],
+      [
+        "¿Me perderé un mensaje importante?",
+        "Tú eliges las apps y las horas, y puedes volver a activar cualquier app con un toque."
+      ],
+      [
+        "¿Funciona con mi otra VPN?",
+        "Android usa una sola VPN a la vez. Fortryn te avisa antes de empezar y nunca reemplaza la tuya sin preguntarte."
+      ],
+      [
+        "¿Necesito una cuenta?",
+        "No. Instala y empieza."
+      ]
+    ],
+    "zH": "Prueba tu primera noche tranquila.",
+    "zB": "Deja tu correo y te enviaremos el enlace de la beta cuando esté lista."
+  }
 };
 
 export default es;
