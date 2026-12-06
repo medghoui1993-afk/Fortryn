@@ -30,5 +30,7 @@ begin
 end;
 $function$;
 
-revoke all on function public.join_waitlist(text, text, smallint) from public;
-grant execute on function public.join_waitlist(text, text, smallint) to anon, authenticated;
+-- Same access as before (see waitlist_revoke_authenticated): only anonymous site visitors may call it.
+-- Supabase grants new functions to anon/authenticated by default, so revoke explicitly.
+revoke all on function public.join_waitlist(text, text, smallint) from public, anon, authenticated;
+grant execute on function public.join_waitlist(text, text, smallint) to anon, service_role;
