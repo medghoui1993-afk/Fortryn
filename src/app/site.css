@@ -255,7 +255,8 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp .prorow b { flex: 1; font-size: 15px; font-weight: 500; }
 
 /* faq */
-.lp .faq { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(24px,5vw,72px); padding-top: 0; }
+.lp .faq { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(24px,5vw,72px); }
+.lp #faq.band { padding-top: 0; }
 @media (max-width: 860px) { .lp .faq { grid-template-columns: minmax(0,1fr); } }
 .lp .qa details { border-bottom: 1px solid var(--ink100); padding-block: 18px; }
 .lp .qa summary { cursor: pointer; font-size: 19px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
@@ -290,4 +291,30 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
   .lp .sw .k, .lp .pill .w, .lp .plane, .lp .sky, .lp .caption, .lp .ssw .kn, .lp .ssw .kg, .lp .ic .bd i { transition: none; }
   .lp .ic.play * { animation: none !important; }
   .lp .scenebox svg, .lp .cap-t { animation: none; }
+}
+
+/* faint background figures (Open Peeps, CC0) */
+.lp .has-peep { position: relative; overflow: hidden; }
+.lp .has-peep > .in { position: relative; z-index: 1; }
+.lp .peep { position: absolute; z-index: 0; display: flex; align-items: flex-end; gap: 4px; pointer-events: none; user-select: none; height: clamp(190px, 21vw, 300px); }
+.lp .peep img { height: 100%; width: auto; display: block; }
+.lp .peep-light { opacity: .11; color: #3b1585; }
+.lp .peep-dark { opacity: .16; color: #fff; }
+.lp .peep .prop { height: 34%; width: auto; fill: none; stroke: currentColor; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.lp .peep-light .prop .pf { fill: #fff; }
+.lp .peep-dark .prop .pf { fill: #3a1a8c; }
+.lp .peep .prop .pl { fill: currentColor; }
+.lp .peep .prop-video { height: 40%; }
+.lp .peep .prop-sleep { align-self: flex-start; margin-top: 4%; }
+.lp .peep.at-start { inset-inline-start: max(2vw, 8px); }
+.lp .peep.at-end { inset-inline-end: max(2vw, 8px); }
+.lp .peep.at-bottom { bottom: 0; }
+.lp #faq .peep.at-start { inset-inline-start: max(6vw, 16px); }
+.lp .peep.at-top { top: clamp(24px, 4vw, 56px); }
+/* figures face the content: mirror them on RTL pages */
+[dir="rtl"] .lp .peep img, [dir="rtl"] .lp .peep .prop-coffee { transform: scaleX(-1); }
+@media (max-width: 700px) {
+  .lp .peep { height: 150px; }
+  .lp .peep-light { opacity: .08; }
+  .lp .peep-dark { opacity: .12; }
 }

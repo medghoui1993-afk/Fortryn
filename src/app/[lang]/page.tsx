@@ -8,6 +8,7 @@ import { Hero } from "@/components/landing/hero";
 import { Moments } from "@/components/landing/moments";
 import { ToggleSwitch } from "@/components/landing/toggle-switch";
 import { AppBadge, Icon, Logo } from "@/components/landing/bits";
+import { Peep } from "@/components/landing/peep";
 import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -33,7 +34,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <main>
         <Hero t={t} lang={lang} ctaHref="#join" />
 
-        <section className="band">
+        <section className="band has-peep">
+          <Peep name="sitting-11" prop="coffee" className="at-start at-bottom" />
           <div className="in split">
             <div>
               <h2>{t.pH}</h2>
@@ -152,7 +154,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band check">
+        <section className="band check has-peep">
+          <Peep name="sitting-6" prop="video" className="at-start at-bottom" />
           <div className="in split">
             <div>
               <span className="beta">{t.beta}</span>
@@ -180,7 +183,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band trust">
+        <section className="band trust has-peep">
+          <Peep name="sitting-12" variant="dark" className="at-end at-top" />
           <div className="in">
             <h2>{t.tH}</h2>
             <div className="tgrid">
@@ -195,7 +199,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band" id="pricing">
+        <section className="band has-peep" id="pricing">
+          <Peep name="sitting-14" className="at-end at-bottom" />
           <div className="in">
             <h2>{t.plH}</h2>
             <div className="plans">
@@ -232,7 +237,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band" id="faq">
+        <section className="band has-peep" id="faq">
+          <Peep name="standing-25" className="at-start at-bottom" />
           <div className="in faq">
             <h2>{t.fH}</h2>
             <div className="qa">
@@ -246,7 +252,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band final" id="join">
+        <section className="band final has-peep" id="join">
+          <Peep name="sitting-1" variant="dark" prop="sleep" className="at-end at-bottom" />
           <span className="moonc" aria-hidden="true" />
           <div className="in">
             <h2>{t.zH}</h2>
