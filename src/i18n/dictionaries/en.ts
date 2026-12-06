@@ -26,7 +26,7 @@ const en = {
   "footer": {
     "privacy": "Privacy",
     "contact": "Contact",
-    "affiliation": "WhatsApp, YouTube and other names are trademarks of their owners. Fortryn is not affiliated with them.",
+    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube and other app names and logos are trademarks of their owners. Fortryn is independent and is not affiliated with, endorsed or sponsored by Meta, ByteDance, Google or any other company.",
     "rights": "© 2026 Fortryn"
   },
   "landing": {
@@ -209,6 +209,10 @@ const en = {
       [
         "Why does Fortryn ask for VPN permission?",
         "It's the way Android lets an app cut one app's internet without root. Everything happens on your phone and goes through no server."
+      ],
+      [
+        "Will Fortryn harm my apps?",
+        "No. It changes nothing inside them and never touches your accounts. It only cuts their internet at the times you choose, and when you switch an app back on, it works exactly as before. You keep your apps instead of deleting them."
       ],
       [
         "Will it drain my battery?",

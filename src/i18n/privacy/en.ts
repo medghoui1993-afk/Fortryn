@@ -24,7 +24,7 @@ const en: PrivacyPolicy = {
   metaDescription:
     "How Fortryn handles your data: local-first, no account, no traffic content inspection, and no sharing of your app list with advertisers.",
   title: "Privacy policy",
-  updated: "Last updated: December 5, 2026",
+  updated: "Last updated: December 6, 2026",
   status:
     "Fortryn has not launched yet. This policy describes how the app and this website are designed to handle data, and will be updated before the app is released.",
   summaryTitle: "The short version",
@@ -77,8 +77,17 @@ const en: PrivacyPolicy = {
       ],
     },
     {
+      id: "your-apps",
+      heading: "5. Fortryn and the apps you use",
+      paragraphs: [
+        "Fortryn is independent and has no connection to the apps whose names or logos appear on our website. We mention them only as examples, because they are the apps most people use.",
+        "Fortryn changes nothing inside your apps, does not read their messages or notifications, and never touches your accounts in them. All it does is cut the internet connection of the app you choose, at the times you set, through the VPN permission that Android provides. When you switch the app back on, it works exactly as before.",
+        "So you don't need to delete an app or sign out of your account. You keep it whole, and you decide when it goes online.",
+      ],
+    },
+    {
       id: "third-parties",
-      heading: "5. Services provided by others",
+      heading: "6. Services provided by others",
       paragraphs: ["Some features rely on third-party services that process limited data under their own privacy policies:"],
       bullets: [
         "Google Play: downloads, updates and Pro purchases go through Google Play. Google processes your payment details; we only receive confirmation of your purchase status.",
@@ -88,7 +97,7 @@ const en: PrivacyPolicy = {
     },
     {
       id: "never",
-      heading: "6. What we never do",
+      heading: "7. What we never do",
       bullets: [
         "Sell your personal data.",
         "Pass your app list, traffic log or scan results to advertisers or analytics providers.",
@@ -99,7 +108,7 @@ const en: PrivacyPolicy = {
     },
     {
       id: "website",
-      heading: "7. This website",
+      heading: "8. This website",
       paragraphs: [
         "fortryn.com is hosted on Vercel. Like most web hosts, Vercel processes technical data such as your IP address, browser type and the pages requested, to deliver the site and protect it against abuse.",
         "The website currently uses no advertising, no analytics and no tracking cookies. Your language is detected from your browser's language setting and is not stored.",
@@ -108,7 +117,7 @@ const en: PrivacyPolicy = {
     },
     {
       id: "retention",
-      heading: "8. Retention and deletion",
+      heading: "9. Retention and deletion",
       bullets: [
         "You choose how long the traffic log is kept, and you can clear it at any time.",
         "Uninstalling Fortryn deletes all of its data from your phone.",
@@ -117,7 +126,7 @@ const en: PrivacyPolicy = {
     },
     {
       id: "rights",
-      heading: "9. Your rights",
+      heading: "10. Your rights",
       paragraphs: [
         "Depending on where you live (for example under the GDPR in Europe, the CCPA in California, or data protection laws in Saudi Arabia and the UAE), you may have the right to access, correct, delete or object to the processing of your personal data.",
         "Because the app keeps your data on your device, you can view and delete most of it directly in the app. For anything else, contact us and we will respond within the time required by law.",
@@ -125,28 +134,28 @@ const en: PrivacyPolicy = {
     },
     {
       id: "children",
-      heading: "10. Children",
+      heading: "11. Children",
       paragraphs: [
         "Fortryn is not directed at children under 13, and we do not knowingly collect personal data from them.",
       ],
     },
     {
       id: "security",
-      heading: "11. Security",
+      heading: "12. Security",
       paragraphs: [
         "Keeping data on your device by default is our main safeguard. Where data does leave your device, it is sent over encrypted connections. No system is perfectly secure, but we design Fortryn to collect as little as possible.",
       ],
     },
     {
       id: "changes",
-      heading: "12. Changes to this policy",
+      heading: "13. Changes to this policy",
       paragraphs: [
         "We will update this page when our practices change, and change the date at the top. Significant changes will also be announced in the app.",
       ],
     },
     {
       id: "contact",
-      heading: "13. Contact",
+      heading: "14. Contact",
       paragraphs: [`For any privacy question or request, email ${CONTACT_EMAIL}.`],
     },
   ],

@@ -5,7 +5,7 @@ const es: PrivacyPolicy = {
   metaDescription:
     "Cómo trata Fortryn tus datos: local primero, sin cuenta, sin inspección del contenido del tráfico y sin compartir tu lista de apps con anunciantes.",
   title: "Política de privacidad",
-  updated: "Última actualización: 5 de diciembre de 2026",
+  updated: "Última actualización: 6 de diciembre de 2026",
   status:
     "Fortryn aún no se ha lanzado. Esta política describe cómo están diseñados la app y este sitio web para tratar los datos, y se actualizará antes de publicar la app.",
   summaryTitle: "En resumen",
@@ -58,8 +58,17 @@ const es: PrivacyPolicy = {
       ],
     },
     {
+      id: "your-apps",
+      heading: "5. Fortryn y las apps que usas",
+      paragraphs: [
+        "Fortryn es independiente y no tiene relación con las apps cuyos nombres o logotipos aparecen en nuestro sitio. Solo las mencionamos como ejemplos, porque son las apps que usa la mayoría de la gente.",
+        "Fortryn no cambia nada dentro de tus apps, no lee sus mensajes ni sus notificaciones y nunca toca tus cuentas en ellas. Lo único que hace es cortar la conexión a internet de la app que eliges, en las horas que fijas, mediante el permiso de VPN que ofrece Android. Cuando vuelves a activar la app, funciona exactamente como antes.",
+        "Así que no necesitas borrar una app ni cerrar sesión en tu cuenta. La conservas entera y decides tú cuándo se conecta.",
+      ],
+    },
+    {
       id: "third-parties",
-      heading: "5. Servicios de terceros",
+      heading: "6. Servicios de terceros",
       paragraphs: ["Algunas funciones dependen de servicios de terceros que tratan datos limitados según sus propias políticas de privacidad:"],
       bullets: [
         "Google Play: las descargas, actualizaciones y compras de Pro se realizan a través de Google Play. Google procesa tus datos de pago; nosotros solo recibimos la confirmación del estado de tu compra.",
@@ -69,7 +78,7 @@ const es: PrivacyPolicy = {
     },
     {
       id: "never",
-      heading: "6. Lo que nunca hacemos",
+      heading: "7. Lo que nunca hacemos",
       bullets: [
         "Vender tus datos personales.",
         "Pasar tu lista de apps, registro de tráfico o resultados de análisis a anunciantes o proveedores de analítica.",
@@ -80,7 +89,7 @@ const es: PrivacyPolicy = {
     },
     {
       id: "website",
-      heading: "7. Este sitio web",
+      heading: "8. Este sitio web",
       paragraphs: [
         "fortryn.com está alojado en Vercel. Como la mayoría de los proveedores de alojamiento, Vercel procesa datos técnicos como tu dirección IP, el tipo de navegador y las páginas solicitadas, para servir el sitio y protegerlo contra abusos.",
         "Actualmente el sitio no usa publicidad, analítica ni cookies de seguimiento. Tu idioma se detecta a partir de la configuración de idioma de tu navegador y no se guarda.",
@@ -89,7 +98,7 @@ const es: PrivacyPolicy = {
     },
     {
       id: "retention",
-      heading: "8. Conservación y eliminación",
+      heading: "9. Conservación y eliminación",
       bullets: [
         "Tú eliges cuánto tiempo se conserva el registro de tráfico y puedes borrarlo en cualquier momento.",
         "Desinstalar Fortryn elimina todos sus datos de tu teléfono.",
@@ -98,7 +107,7 @@ const es: PrivacyPolicy = {
     },
     {
       id: "rights",
-      heading: "9. Tus derechos",
+      heading: "10. Tus derechos",
       paragraphs: [
         "Según dónde vivas (por ejemplo, conforme al RGPD en Europa, la CCPA en California o las leyes de protección de datos de Arabia Saudí y los Emiratos), puedes tener derecho a acceder, corregir, eliminar u oponerte al tratamiento de tus datos personales.",
         "Como la app guarda tus datos en tu dispositivo, puedes ver y eliminar la mayoría directamente en la app. Para cualquier otra solicitud, contáctanos y responderemos en el plazo que exija la ley.",
@@ -106,28 +115,28 @@ const es: PrivacyPolicy = {
     },
     {
       id: "children",
-      heading: "10. Menores",
+      heading: "11. Menores",
       paragraphs: [
         "Fortryn no está dirigido a menores de 13 años, y no recopilamos a sabiendas datos personales de ellos.",
       ],
     },
     {
       id: "security",
-      heading: "11. Seguridad",
+      heading: "12. Seguridad",
       paragraphs: [
         "Guardar los datos en tu dispositivo por defecto es nuestra principal protección. Cuando algún dato sale de tu dispositivo, se envía mediante conexiones cifradas. Ningún sistema es perfectamente seguro, pero diseñamos Fortryn para recopilar lo mínimo posible.",
       ],
     },
     {
       id: "changes",
-      heading: "12. Cambios en esta política",
+      heading: "13. Cambios en esta política",
       paragraphs: [
         "Actualizaremos esta página cuando cambien nuestras prácticas y modificaremos la fecha de arriba. Los cambios importantes también se anunciarán en la app.",
       ],
     },
     {
       id: "contact",
-      heading: "13. Contacto",
+      heading: "14. Contacto",
       paragraphs: [`Para cualquier pregunta o solicitud sobre privacidad, escribe a ${CONTACT_EMAIL}.`],
     },
   ],

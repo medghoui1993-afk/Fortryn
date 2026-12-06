@@ -28,7 +28,7 @@ const fr: Dictionary = {
   "footer": {
     "privacy": "Confidentialité",
     "contact": "Contact",
-    "affiliation": "WhatsApp, YouTube et les autres noms sont des marques de leurs propriétaires. Fortryn n'y est pas affilié.",
+    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube et les autres noms et logos d'applis sont des marques de leurs propriétaires. Fortryn est indépendant : il n'est affilié ni à Meta, ni à ByteDance, ni à Google, ni à aucune autre société, et n'est soutenu par aucune d'elles.",
     "rights": "© 2026 Fortryn"
   },
   "landing": {
@@ -211,6 +211,10 @@ const fr: Dictionary = {
       [
         "Pourquoi Fortryn demande-t-il l'autorisation VPN ?",
         "C'est le moyen prévu par Android pour couper internet à une seule appli sans root. Tout se passe sur votre téléphone, sans passer par aucun serveur."
+      ],
+      [
+        "Fortryn peut-il abîmer mes applis ?",
+        "Non. Il ne modifie rien à l'intérieur et ne touche jamais à vos comptes : il coupe seulement leur connexion aux heures que vous choisissez. Quand vous réactivez une appli, elle fonctionne exactement comme avant. Vous gardez vos applis au lieu de les supprimer."
       ],
       [
         "Est-ce que ça vide la batterie ?",
