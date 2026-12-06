@@ -318,3 +318,36 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
   .lp .peep-light { opacity: .08; }
   .lp .peep-dark { opacity: .12; }
 }
+
+/* trust band: animated backdrop (rules orbit the phone, never leave it) */
+.lp .trust-anim { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: .45; }
+[dir="rtl"] .lp .trust-anim { transform: scaleX(-1); }
+.lp .tb-sw, .lp .tb-knob, .lp .tb-pulse circle { transform-box: fill-box; transform-origin: center; }
+.lp .trust-anim .tb-orbit { transform-box: view-box; transform-origin: 930px 300px; }
+.lp .tb-in { animation: lp-tb-spin 56s linear infinite; }
+.lp .tb-out { animation: lp-tb-spin 84s linear infinite reverse; }
+.lp .tb-sw.tb-in { animation: lp-tb-spin 56s linear infinite reverse; }
+.lp .tb-sw.tb-out { animation: lp-tb-spin 84s linear infinite; }
+.lp .tb-track { fill: rgba(255,255,255,.16); }
+.lp .tb-knob { fill: #ff4d6d; transform: translateX(-10px); }
+.lp .tb-knob.on { fill: #3ddc84; transform: translateX(10px); }
+.lp .tb-orbit .tb-knob { animation: lp-tb-flip-on 9s var(--spring) infinite; }
+.lp .tb-orbit .tb-knob.on { animation-name: lp-tb-flip-off; }
+.lp .tb-ring { fill: none; stroke: rgba(255,255,255,.14); stroke-width: 1.5; stroke-dasharray: 3 9; }
+.lp .tb-pulse circle { fill: none; stroke: rgba(255,255,255,.4); stroke-width: 2; animation: lp-tb-pulse 7s ease-out infinite; opacity: 0; }
+.lp .tb-pulse-2 circle { animation-delay: 3.5s; }
+.lp .tb-phone { animation: lp-tb-float 8s ease-in-out infinite; }
+.lp .tb-body { fill: rgba(255,255,255,.1); stroke: rgba(255,255,255,.4); stroke-width: 2; }
+.lp .tb-screen { fill: rgba(20,0,60,.25); }
+.lp .tb-cam { fill: rgba(255,255,255,.35); }
+.lp .tb-line { fill: rgba(255,255,255,.3); }
+.lp .tb-phone .tb-knob { transform: none; }
+.lp .tb-stroke { fill: none; stroke: rgba(255,255,255,.5); stroke-width: 3; stroke-linecap: round; }
+.lp .tb-fill { fill: rgba(255,255,255,.5); }
+@keyframes lp-tb-spin { to { transform: rotate(360deg); } }
+@keyframes lp-tb-float { 50% { transform: translateY(-10px); } }
+@keyframes lp-tb-pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.3); opacity: 0; } }
+@keyframes lp-tb-flip-on { 0%, 45% { transform: translateX(-10px); fill: #ff4d6d; } 50%, 95% { transform: translateX(10px); fill: #3ddc84; } 100% { transform: translateX(-10px); fill: #ff4d6d; } }
+@keyframes lp-tb-flip-off { 0%, 45% { transform: translateX(10px); fill: #3ddc84; } 50%, 95% { transform: translateX(-10px); fill: #ff4d6d; } 100% { transform: translateX(10px); fill: #3ddc84; } }
+@media (max-width: 900px) { .lp .trust-anim { opacity: .35; inset: auto; inset-inline-end: -150px; bottom: -40px; width: 640px; height: 320px; } }
+@media (prefers-reduced-motion: reduce) { .lp .trust-anim *, .lp .trust-anim .tb-orbit { animation: none !important; } }

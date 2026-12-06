@@ -9,6 +9,7 @@ import { Moments } from "@/components/landing/moments";
 import { ToggleSwitch } from "@/components/landing/toggle-switch";
 import { AppBadge, Icon, Logo } from "@/components/landing/bits";
 import { Peep } from "@/components/landing/peep";
+import { TrustBackdrop } from "@/components/landing/trust-backdrop";
 import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -184,7 +185,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </section>
 
         <section className="band trust has-peep">
-          <Peep name="sitting-12" variant="dark" className="at-end at-top" />
+          <TrustBackdrop />
           <div className="in">
             <h2>{t.tH}</h2>
             <div className="tgrid">
