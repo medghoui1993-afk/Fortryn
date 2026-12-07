@@ -33,13 +33,13 @@ const es: Dictionary = {
   },
   "landing": {
     "c1h": "Cada app tiene su horario.",
-    "c1s": "Elige cuándo WhatsApp, YouTube o cualquier app puede conectarse. Fuera de su horario se queda en silencio, y el resto del teléfono funciona como siempre.",
+    "c1s": "Elige cuándo WhatsApp, YouTube o cualquier app puede conectarse. Fuera de su horario se queda sin conexión, y el resto del teléfono funciona como siempre.",
     "c2a": "Modo avión para",
     "c2b": ", no para todo el teléfono.",
     "pre": "",
     "one": "una app",
     "c2sr": "Modo avión para una app, no para todo el teléfono.",
-    "c2s": "Corta internet a cualquier app con un toque. Tus mensajes llegan cuando estás listo, y las llamadas y los mapas siguen funcionando.",
+    "c2s": "Corta internet a cualquier app con un toque. Tus mensajes llegan cuando tú decides, y las llamadas y los mapas siguen funcionando.",
     "cta1": "Consigue acceso anticipado",
     "cta2": "Míralo en acción",
     "micro": "La app básica es gratis, y todo se queda en tu teléfono.",
@@ -70,7 +70,7 @@ const es: Dictionary = {
         "Después del trabajo"
       ]
     ],
-    "pH": "¿Apagas todo internet para silenciar una sola app?",
+    "pH": "¿Apagas todo internet por una sola app?",
     "pB": "Apagas el Wi-Fi y pierdes también las llamadas y los mapas. Activas No molestar y se ocultan las notificaciones, pero los mensajes siguen llegando. Android no tiene un interruptor para una sola app. Fortryn lo añade.",
     "cmp": [
       [
@@ -83,7 +83,7 @@ const es: Dictionary = {
       ],
       [
         "Fortryn",
-        "Solo se silencia la app que elegiste"
+        "Solo se desconecta la app que elegiste"
       ]
     ],
     "mH": "Los momentos en los que quieres calma",
@@ -134,7 +134,7 @@ const es: Dictionary = {
         "Sin conexión",
         "Niños",
         "Los juegos de tu hijo funcionan sin conexión.",
-        "Móvil del niño",
+        "Teléfono del niño",
         "Juegos sin conexión"
       ]
     },
@@ -142,7 +142,7 @@ const es: Dictionary = {
     "sSub": "Se configura en menos de un minuto.",
     "steps": [
       "Instala Fortryn y dale permiso una vez.",
-      "Desliza el interruptor de la app que quieres silenciar.",
+      "Desliza el interruptor de la app que quieres desconectar.",
       "Elige las horas. Fortryn mueve el interruptor cada día, a su hora."
     ],
     "s1t": "Te damos la bienvenida",

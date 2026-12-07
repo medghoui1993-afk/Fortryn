@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 
 const fr: Dictionary = {
   "meta": {
-    "title": "Fortryn : le mode avion pour une appli, pas pour tout le téléphone",
+    "title": "Fortryn : le mode avion pour une appli, pas pour tout le téléphone",
     "description": "Choisissez quand chaque appli de votre téléphone Android peut se connecter. Fortryn coupe internet pour les applis choisies, aux horaires que vous fixez, et vos réglages restent sur votre téléphone."
   },
   "nav": {
@@ -21,25 +21,25 @@ const fr: Dictionary = {
     "sending": "Envoi…",
     "success": "C'est noté. Nous vous écrirons quand la bêta sera prête.",
     "invalid": "Saisissez un e-mail valide, comme nom@exemple.com",
-    "error": "Une erreur s'est produite. Veuillez réessayer dans un instant.",
+    "error": "Une erreur s'est produite. Réessayez dans un instant.",
     "note": "Nous utilisons votre e-mail uniquement pour vous parler de Fortryn. Vous pouvez demander sa suppression à tout moment.",
     "noteLink": "Lire la politique de confidentialité"
   },
   "footer": {
     "privacy": "Confidentialité",
     "contact": "Contact",
-    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube et les autres noms et logos d'applis sont des marques de leurs propriétaires. Fortryn est indépendant : il n'est affilié ni à Meta, ni à ByteDance, ni à Google, ni à aucune autre société, et n'est soutenu par aucune d'elles.",
+    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube et les autres noms et logos d'applis sont des marques de leurs propriétaires. Fortryn est indépendant : il n'est affilié ni à Meta, ni à ByteDance, ni à Google, ni à aucune autre société, et n'est soutenu par aucune d'elles.",
     "rights": "© 2026 Fortryn"
   },
   "landing": {
     "c1h": "Chaque appli a ses horaires.",
-    "c1s": "Choisissez quand WhatsApp, YouTube ou n'importe quelle appli peut se connecter. En dehors de ses horaires, elle se tait, et le reste du téléphone fonctionne normalement.",
+    "c1s": "Choisissez quand WhatsApp, YouTube ou n'importe quelle appli peut se connecter. En dehors de ses horaires, elle reste hors ligne, et le reste du téléphone fonctionne normalement.",
     "c2a": "Mode avion pour",
     "c2b": ", pas pour tout le téléphone.",
     "pre": "",
     "one": "une appli",
     "c2sr": "Mode avion pour une appli, pas pour tout le téléphone.",
-    "c2s": "Coupez internet pour n'importe quelle appli, d'un geste. Vos messages arrivent quand vous êtes prêt, et les appels et les cartes continuent de fonctionner.",
+    "c2s": "Coupez internet pour n'importe quelle appli, d'un geste. Vos messages arrivent quand vous le décidez, et les appels et les cartes continuent de fonctionner.",
     "cta1": "Obtenir l'accès anticipé",
     "cta2": "Voir comment ça marche",
     "micro": "L'appli de base est gratuite, et tout reste sur votre téléphone.",
@@ -70,7 +70,7 @@ const fr: Dictionary = {
         "Après le travail"
       ]
     ],
-    "pH": "Vous coupez tout internet pour faire taire une seule appli ?",
+    "pH": "Vous coupez tout internet pour une seule appli ?",
     "pB": "Coupez le Wi-Fi, et vous perdez aussi les appels et les cartes. Activez Ne pas déranger, et les notifications se cachent, mais les messages arrivent quand même. Android n'a pas d'interrupteur pour une seule appli. Fortryn en ajoute un.",
     "cmp": [
       [
@@ -83,7 +83,7 @@ const fr: Dictionary = {
       ],
       [
         "Fortryn",
-        "Seule l'appli choisie se tait"
+        "Seule l'appli choisie passe hors ligne"
       ]
     ],
     "mH": "Les moments où vous voulez du calme",
@@ -114,14 +114,14 @@ const fr: Dictionary = {
         "Économiser les données",
         "YouTube et Netflix en Wi-Fi seulement, pour garder votre forfait pour l'essentiel.",
         "Données mobiles",
-        "En Wi-Fi : tout marche"
+        "En Wi-Fi : tout marche"
       ],
       "roam": [
         "Itinérance",
         "En voyage",
         "À l'étranger, gardez les cartes et les messages, et coupez le reste.",
         "À l'étranger",
-        "En Wi-Fi : tout marche"
+        "En Wi-Fi : tout marche"
       ],
       "privacy": [
         "Toujours",
@@ -142,7 +142,7 @@ const fr: Dictionary = {
     "sSub": "La configuration prend moins d'une minute.",
     "steps": [
       "Installez Fortryn et autorisez-le une fois.",
-      "Basculez l'interrupteur de l'appli à faire taire.",
+      "Basculez l'interrupteur de l'appli à mettre hors ligne.",
       "Choisissez les horaires. Fortryn bascule l'interrupteur chaque jour, à l'heure."
     ],
     "s1t": "Bienvenue dans Fortryn",
@@ -154,7 +154,7 @@ const fr: Dictionary = {
     "every": "Tous les jours",
     "beta": "Bêta",
     "cH": "Quelqu'un vous surveille-t-il à travers votre téléphone ?",
-    "cB": "Bientôt dans Fortryn : un bilan qui montre quelles applis ont des accès sensibles, comme la position, le micro ou les messages, et vous explique quoi faire, simplement.",
+    "cB": "Bientôt dans Fortryn : un bilan qui montre quelles applis ont des accès sensibles, comme la position, le micro ou les messages, et vous explique quoi faire, simplement.",
     "cTitle": "Bilan du téléphone",
     "sample": "Exemple",
     "perms": [
@@ -201,10 +201,10 @@ const fr: Dictionary = {
     ],
     "proL": [
       "Tout ce qui est dans Gratuit",
-      "Des horaires pour chaque appli : par exemple, WhatsApp se connecte de 9 h à 12 h seulement, puis se coupe tout seul",
-      "« Nettoyez vos notifications » : passez vos applis en revue une par une",
+      "Des horaires pour chaque appli : par exemple, WhatsApp se connecte de 9 h à 12 h seulement, puis se coupe tout seul",
+      "« Nettoyez vos notifications » : passez vos applis en revue une par une",
       "Un bilan mensuel des notifications",
-      "Bilan du téléphone (bêta) : voyez quelles applis ont des accès sensibles"
+      "Bilan du téléphone (bêta) : voyez quelles applis ont des accès sensibles"
     ],
     "fH": "Questions avant de commencer",
     "qa": [
@@ -213,8 +213,8 @@ const fr: Dictionary = {
         "C'est le moyen prévu par Android pour couper internet à une seule appli sans root. Tout se passe sur votre téléphone, sans passer par aucun serveur."
       ],
       [
-        "Fortryn peut-il abîmer mes applis ?",
-        "Non. Il ne modifie rien à l'intérieur et ne touche jamais à vos comptes : il coupe seulement leur connexion aux heures que vous choisissez. Quand vous réactivez une appli, elle fonctionne exactement comme avant. Vous gardez vos applis au lieu de les supprimer."
+        "Fortryn peut-il abîmer mes applis ?",
+        "Non. Il ne modifie rien à l'intérieur et ne touche jamais à vos comptes : il coupe seulement leur connexion aux heures que vous choisissez. Quand vous réactivez une appli, elle fonctionne exactement comme avant. Vous gardez vos applis au lieu de les supprimer."
       ],
       [
         "Est-ce que ça vide la batterie ?",
