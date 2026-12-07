@@ -196,7 +196,7 @@ const fr: Dictionary = {
     "freeL": [
       "Un interrupteur pour chaque appli",
       "Règles Wi-Fi et données mobiles séparées",
-      "Horaires simples, comme le mode nuit",
+      "Un horaire pour une appli, comme WhatsApp la nuit",
       "Un bouton notifications pour chaque appli"
     ],
     "proL": [

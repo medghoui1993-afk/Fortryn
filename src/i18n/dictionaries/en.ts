@@ -194,7 +194,7 @@ const en = {
     "freeL": [
       "A switch for every app",
       "Separate Wi-Fi and mobile data rules",
-      "Simple schedules, like Sleep mode",
+      "One schedule for one app, like WhatsApp at night",
       "A notifications button for every app"
     ],
     "proL": [
