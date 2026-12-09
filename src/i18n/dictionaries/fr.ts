@@ -87,6 +87,11 @@ const fr: Dictionary = {
         "Seule l'appli choisie passe hors ligne"
       ]
     ],
+    "dH": "Vos applis consomment votre forfait pendant que le téléphone dort dans votre poche.",
+    "dB": "Elles synchronisent, préchargent des vidéos et téléchargent des mises à jour même quand vous ne les ouvrez pas. Coupez-leur les données mobiles, gardez votre forfait pour les applis que vous utilisez vraiment, et laissez les mises à jour attendre le Wi-Fi.",
+    "dTitle": "Où part votre forfait",
+    "dRows": [["sync", "Consommé en arrière-plan", "Plus de 30 %"], ["price", "Pass 1 Go au Maroc", "10 DH"], ["update", "Mises à jour des applis", "Sur Wi-Fi seulement"], ["signal", "Votre forfait", "Dure plus longtemps"]],
+    "dSrc": "Part de l’arrière-plan mesurée par Opera auprès des utilisateurs de son appli d’économie de données (2015).",
     "mH": "Les moments où vous voulez du calme",
     "mom": {
       "sleep": [

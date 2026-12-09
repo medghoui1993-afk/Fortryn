@@ -12,6 +12,14 @@ import { SceneArt } from "@/components/landing/scene-art";
 import { TrustBackdrop } from "@/components/landing/trust-backdrop";
 import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
 
+// Icons for the data-saving card (Material Symbols shapes).
+const DATA_PATHS = {
+  sync: "M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z",
+  price: "M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z",
+  update: "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+  signal: "M2 22h20V2z",
+};
+
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
@@ -67,6 +75,32 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="band" id="data">
+          <div className="in split">
+            <div>
+              <h2>{t.dH}</h2>
+              <p className="lede">{t.dB}</p>
+            </div>
+            <div className="ccard">
+              <div className="chead">
+                <b>{t.dTitle}</b>
+              </div>
+              {t.dRows.map(([k, label, value]) => (
+                <div key={label} className="crow">
+                  <span className="ct">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d={DATA_PATHS[k as keyof typeof DATA_PATHS]} />
+                    </svg>
+                  </span>
+                  <b>{label}</b>
+                  <span>{value}</span>
+                </div>
+              ))}
+              <p className="dsrc">{t.dSrc}</p>
             </div>
           </div>
         </section>

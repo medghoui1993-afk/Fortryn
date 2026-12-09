@@ -228,6 +228,7 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp .crow .ct svg { width: 20px; height: 20px; }
 .lp .crow b { flex: 1; font-weight: 500; font-size: 16px; }
 .lp .crow span { font-size: 14px; color: var(--ink700); white-space: nowrap; }
+.lp .dsrc { margin: 10px 6px 0; font-size: 12px; line-height: 1.5; color: var(--ink500); }
 
 /* trust */
 .lp .trust { background: linear-gradient(160deg,#4b12b8,#2a0866); color: #fff; }

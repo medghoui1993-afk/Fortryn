@@ -85,6 +85,11 @@ const en = {
         "Only the app you picked goes quiet"
       ]
     ],
+    "dH": "Your apps spend your mobile data while your phone sits in your pocket.",
+    "dB": "Apps sync, preload videos and download updates even when you're not using them. Cut their mobile data, keep it for the apps you actually open, and let updates wait for Wi-Fi.",
+    "dTitle": "Where your data goes",
+    "dRows": [["sync", "Used by apps in the background", "Over 30%"], ["update", "App updates", "Wait for Wi-Fi"], ["signal", "Your data plan", "Lasts longer"]],
+    "dSrc": "Background share measured by Opera among users of its data-saving app (2015).",
     "mH": "The moments you want quiet",
     "mom": {
       "sleep": [

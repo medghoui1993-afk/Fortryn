@@ -87,6 +87,11 @@ const es: Dictionary = {
         "Solo se desconecta la app que elegiste"
       ]
     ],
+    "dH": "Tus apps gastan tus datos móviles mientras el teléfono está en tu bolsillo.",
+    "dB": "Sincronizan, precargan videos y descargan actualizaciones aunque no las uses. Córtales los datos móviles, guarda tu plan para las apps que de verdad abres y deja que las actualizaciones esperen al Wi-Fi.",
+    "dTitle": "A dónde van tus datos",
+    "dRows": [["sync", "Usado por apps en segundo plano", "Más del 30 %"], ["update", "Actualizaciones de apps", "Solo con Wi-Fi"], ["signal", "Tu plan de datos", "Dura más"]],
+    "dSrc": "Proporción en segundo plano medida por Opera entre los usuarios de su app de ahorro de datos (2015).",
     "mH": "Los momentos en los que quieres calma",
     "mom": {
       "sleep": [
