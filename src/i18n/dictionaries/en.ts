@@ -86,7 +86,7 @@ const en = {
       ]
     ],
     "dH": "Save over $109 a year with Fortryn.",
-    "dB": "That's what apps spend of your mobile data while they run in the background, syncing and preloading videos even when you're not using them. We counted at the lowest estimate: 1 GB a day, 30% of it in the background. Cut their data and the money stays yours.",
+    "dB": "That's what apps spend of your mobile data while they run in the background, syncing and preloading videos even when you're not using them. We counted at the lowest estimate: 1 GB a day, 30% of it in the background. Cut their data and the money stays yours. Cut Google Play on mobile data too, and your apps update on Wi-Fi only.",
     "dBig": "$109",
     "dBigL": "a year, from background data alone",
     "mH": "The moments you want quiet",

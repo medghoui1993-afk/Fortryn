@@ -88,7 +88,7 @@ const fr: Dictionary = {
       ]
     ],
     "dH": "Économisez plus de 109 $ par an avec Fortryn.",
-    "dB": "C’est ce que vos applis consomment en données mobiles en arrière-plan : elles synchronisent et préchargent des vidéos même quand vous ne les ouvrez pas. Estimation basse : 1 Go par jour, dont 30 % en arrière-plan. Coupez-leur les données, et cet argent reste dans votre poche.",
+    "dB": "C’est ce que vos applis consomment en données mobiles en arrière-plan : elles synchronisent et préchargent des vidéos même quand vous ne les ouvrez pas. Estimation basse : 1 Go par jour, dont 30 % en arrière-plan. Coupez-leur les données, et cet argent reste dans votre poche. Coupez aussi les données mobiles du Google Play Store, et vos applis ne se mettent à jour qu’en Wi-Fi.",
     "dBig": "109 $",
     "dBigL": "par an, rien qu’en arrière-plan",
     "mH": "Les moments où vous voulez du calme",

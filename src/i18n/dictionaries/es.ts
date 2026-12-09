@@ -88,7 +88,7 @@ const es: Dictionary = {
       ]
     ],
     "dH": "Ahorra más de 109 dólares al año con Fortryn.",
-    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano: sincronizan y precargan videos aunque no las uses. Lo calculamos con la estimación más baja, 1 GB al día, con el 30 % en segundo plano. Córtales los datos y ese dinero se queda contigo.",
+    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano: sincronizan y precargan videos aunque no las uses. Lo calculamos con la estimación más baja, 1 GB al día, con el 30 % en segundo plano. Córtales los datos y ese dinero se queda contigo. Córtale también los datos a Google Play Store y tus apps solo se actualizarán con Wi-Fi.",
     "dBig": "109 US$",
     "dBigL": "al año, solo en segundo plano",
     "mH": "Los momentos en los que quieres calma",
