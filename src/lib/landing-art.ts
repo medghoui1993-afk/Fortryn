@@ -8,7 +8,8 @@ import type { Locale } from "@/i18n/config";
 
 export type MomentKey = "sleep" | "focus" | "after" | "data" | "roam" | "privacy" | "kids";
 export type AppKey =
-  | "wa" | "yt" | "ig" | "tt" | "sl" | "tm" | "gm" | "nf" | "mp" | "fl" | "ca" | "we" | "pz" | "rc";
+  | "wa" | "yt" | "ig" | "tt" | "sl" | "tm" | "gm" | "nf" | "mp" | "fl" | "ca" | "we" | "pz" | "rc"
+  | "fb" | "sc" | "xx";
 
 export const MOMENT_KEYS: MomentKey[] = ["sleep", "focus", "after", "data", "roam", "privacy", "kids"];
 
@@ -28,6 +29,9 @@ export const APPS: Record<AppKey, [string[], string, string]> = {
   we: [["Weather", "الطقس", "Météo", "Tiempo"], "#3BA3F0", "We"],
   pz: [["Puzzle", "لعبة ألغاز", "Puzzle", "Puzle"], "#7048E8", "Pz"],
   rc: [["Racing", "لعبة سباق", "Course", "Carreras"], "#F76707", "Rc"],
+  fb: [["Facebook", "فيسبوك"], "#1877F2", "f"],
+  sc: [["Snapchat", "سناب شات"], "#F7D600", "S"],
+  xx: [["X", "إكس"], "#16151C", "X"],
 };
 const LI: Record<Locale, number> = { en: 0, ar: 1, fr: 2, es: 3 };
 export const appName = (k: AppKey, lang: Locale) => {

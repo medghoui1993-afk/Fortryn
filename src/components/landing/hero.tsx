@@ -112,6 +112,9 @@ export function Hero({ t, lang, ctaHref }: { t: T; lang: Locale; ctaHref: string
   }, [i, concept, reduce, t, lang]);
 
   const c1 = concept === 1;
+  // Keep the comma with the pill and move the rest to its own line on phones.
+  const c2punct = /^[،,]/.test(t.c2b) ? t.c2b[0] : "";
+  const c2rest = t.c2b.slice(c2punct.length).trimStart();
   const word = C2.cycle[i] ?? "one";
   const off: AppKey[] = c1 ? C1.off[i] ?? [] : word === "one" ? [] : [word];
   const rows = c1 ? C1.rows : C2.rows;
@@ -151,8 +154,13 @@ export function Hero({ t, lang, ctaHref }: { t: T; lang: Locale; ctaHref: string
         <div className="concept" data-c="2">
           <h1>
             <span aria-hidden="true">
-              {t.c2a} <span className="pill" ref={pillRef} dangerouslySetInnerHTML={{ __html: firstPill }} />
-              {t.c2b}
+              {t.c2a}{" "}
+              <span className="nw">
+                <span className="pill" ref={pillRef} dangerouslySetInnerHTML={{ __html: firstPill }} />
+                {c2punct}
+              </span>{" "}
+              <br className="c2br" />
+              {c2rest}
             </span>
             <span className="sr">{t.c2sr}</span>
           </h1>
@@ -180,7 +188,7 @@ export function Hero({ t, lang, ctaHref }: { t: T; lang: Locale; ctaHref: string
               </svg>
             )}
           </button>
-          <span>{t.ctrl}</span>
+          <span className="ctrl-t">{t.ctrl}</span>
         </div>
       </div>
 

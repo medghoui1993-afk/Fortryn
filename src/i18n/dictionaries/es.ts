@@ -12,7 +12,8 @@ const es: Dictionary = {
     "pricing": "Precios",
     "faq": "Preguntas",
     "cta": "Acceso anticipado",
-    "language": "Idioma"
+    "language": "Idioma",
+    "ctaShort": "Unirme"
   },
   "waitlist": {
     "label": "Tu correo",
@@ -29,7 +30,7 @@ const es: Dictionary = {
     "privacy": "Privacidad",
     "terms": "Términos",
     "contact": "Contacto",
-    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube y los demás nombres y logotipos de apps son marcas de sus propietarios. Fortryn es independiente: no está afiliado a Meta, ByteDance, Google ni a ninguna otra empresa, y ninguna lo patrocina.",
+    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube, Snapchat, X y los demás nombres y logotipos de apps son marcas de sus propietarios. Fortryn es independiente: no está afiliado a Meta, ByteDance, Google, Snap, X Corp. ni a ninguna otra empresa, y ninguna lo patrocina.",
     "rights": "© 2026 Fortryn"
   },
   "landing": {
@@ -87,8 +88,29 @@ const es: Dictionary = {
         "Solo se desconecta la app que elegiste"
       ]
     ],
+    "apH": "Estas apps se llevan más de tu día de lo que crees",
+    "apB": "Están hechas para que no las sueltes, y sus notificaciones no paran. Con Fortryn, tú decides cuándo se conecta cada una.",
+    "pilH": "Lo que Fortryn te devuelve",
+    "pil": [
+      [
+        "Calma",
+        "Noches tranquilas. Tus mensajes esperan a la mañana."
+      ],
+      [
+        "Tiempo",
+        "Cada app tiene sus horas, y TikTok se queda fuera de tu jornada."
+      ],
+      [
+        "Dinero",
+        "Más de 109 US$ al año se quedan contigo en vez de irse en datos en segundo plano."
+      ],
+      [
+        "Privacidad",
+        "Una app cortada no envía nada, y tus ajustes nunca salen de tu teléfono."
+      ]
+    ],
     "dH": "Ahorra más de 109 dólares al año con Fortryn.",
-    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano: sincronizan y precargan videos aunque no las uses. Lo calculamos con la estimación más baja, 1 GB al día, con el 30 % en segundo plano. Córtales los datos y ese dinero se queda contigo. Córtale también los datos a Google Play Store y tus apps solo se actualizarán con Wi-Fi.",
+    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano, aunque no las uses. Con la estimación más baja: 1 GB al día, con el 30 % en segundo plano. Córtales los datos, y también a Google Play Store, y tus apps solo se actualizarán con Wi-Fi.",
     "dBig": "109 US$",
     "dBigL": "al año, solo en segundo plano",
     "mH": "Los momentos en los que quieres calma",
@@ -157,7 +179,7 @@ const es: Dictionary = {
     "from": "Silencio desde",
     "until": "Hasta",
     "every": "Todos los días",
-    "beta": "Beta",
+    "beta": "Próximamente",
     "cH": "¿Alguien te vigila a través de tu teléfono?",
     "cB": "Pronto en Fortryn: una revisión que muestra qué apps tienen accesos sensibles, como la ubicación, el micrófono o los mensajes, y te explica qué hacer, con palabras sencillas.",
     "cTitle": "Revisión del teléfono",
@@ -193,24 +215,45 @@ const es: Dictionary = {
         "Funciona en tu teléfono tal como está, sin modificar el sistema."
       ]
     ],
-    "plH": "Lo esencial es gratis. Pro te da un control más fino de cada app.",
+    "vH": "Nuestra visión: un teléfono que trabaja para ti, en las horas que eliges",
+    "vB": "Creemos que tienes derecho a desconectarte de los mensajes en tu descanso, sin apagar el teléfono. Más de una decena de países ya protegen este derecho en sus leyes laborales. También creemos que los datos que nadie necesita no deberían enviarse: cada gigabyte pasa por redes que consumen energía.",
+    "vL": [
+      [
+        "El derecho a desconectar",
+        "Tus horas de descanso son tuyas. Los mensajes pueden esperar."
+      ],
+      [
+        "Respeto por tu atención",
+        "Tú decides cuándo te llega una app."
+      ],
+      [
+        "Menos desperdicio",
+        "Lo que no necesitas no se envía, y tus datos móviles rinden más."
+      ]
+    ],
+    "plH": "Lo esencial es gratis. Pro te da más control.",
     "free": "Gratis",
     "freeP": "Para todos",
     "pro": "Pro",
-    "proP": "Precio anunciado antes del lanzamiento",
+    "proP": "Un solo pago, sin suscripción",
     "freeL": [
-      "Un interruptor para cada app",
-      "Reglas separadas para Wi-Fi y datos móviles",
+      "Un interruptor por app corta su Wi-Fi y sus datos móviles a la vez",
+      "Corta solo el Wi-Fi o solo los datos móviles de cualquier app",
       "Un horario para una app, como WhatsApp por la noche",
-      "Un botón de notificaciones para cada app"
+      "Un botón de notificaciones para cada app",
+      "Activa o detén Fortryn desde la configuración rápida"
     ],
     "proL": [
       "Todo lo de Gratis",
-      "Horarios para cada app: por ejemplo, WhatsApp se conecta solo de 9 a 12 y luego se apaga solo",
+      "Horarios para cada app: WhatsApp se conecta solo de 9 a 12 y luego se apaga solo"
+    ],
+    "proSoon": [
       "«Limpia tus notificaciones»: repasa tus apps una por una",
       "Una revisión mensual de notificaciones",
-      "Revisión del teléfono (beta): mira qué apps tienen accesos sensibles"
+      "Revisión del teléfono: mira qué apps tienen accesos sensibles"
     ],
+    "soon": "Próximamente",
+    "ctaS": "Acceso anticipado",
     "fH": "Preguntas antes de empezar",
     "qa": [
       [
@@ -232,6 +275,14 @@ const es: Dictionary = {
       [
         "¿Funciona con mi otra VPN?",
         "Android usa una sola VPN a la vez. Fortryn te avisa antes de empezar y nunca reemplaza la tuya sin preguntarte."
+      ],
+      [
+        "¿Fortryn lee mis notificaciones o mensajes?",
+        "No, nunca. Fortryn solo decide si una app puede conectarse."
+      ],
+      [
+        "¿Cuánto cuesta Pro?",
+        "Pagas una sola vez, sin suscripción. Ves el precio en tu moneda dentro de la app antes de pagar."
       ],
       [
         "¿Necesito una cuenta?",

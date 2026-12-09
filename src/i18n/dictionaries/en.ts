@@ -10,7 +10,8 @@ const en = {
     "pricing": "Pricing",
     "faq": "FAQ",
     "cta": "Get early access",
-    "language": "Language"
+    "language": "Language",
+    "ctaShort": "Join"
   },
   "waitlist": {
     "label": "Your email",
@@ -27,7 +28,7 @@ const en = {
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",
-    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube and other app names and logos are trademarks of their owners. Fortryn is independent and is not affiliated with, endorsed or sponsored by Meta, ByteDance, Google or any other company.",
+    "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube, Snapchat, X and other app names and logos are trademarks of their owners. Fortryn is independent and is not affiliated with, endorsed or sponsored by Meta, ByteDance, Google, Snap, X Corp. or any other company.",
     "rights": "© 2026 Fortryn"
   },
   "landing": {
@@ -85,8 +86,29 @@ const en = {
         "Only the app you picked goes quiet"
       ]
     ],
+    "apH": "These apps take more of your day than you think",
+    "apB": "They're made to keep you watching, and their notifications never stop. With Fortryn, you decide when each one can go online.",
+    "pilH": "What Fortryn gives back to you",
+    "pil": [
+      [
+        "Calm",
+        "Quiet nights. Your messages wait for the morning."
+      ],
+      [
+        "Time",
+        "Every app gets its hours, so TikTok stays out of your work day."
+      ],
+      [
+        "Money",
+        "Over $109 a year stays with you instead of going to background data."
+      ],
+      [
+        "Privacy",
+        "An app you cut off sends nothing, and your settings never leave your phone."
+      ]
+    ],
     "dH": "Save over $109 a year with Fortryn.",
-    "dB": "That's what apps spend of your mobile data while they run in the background, syncing and preloading videos even when you're not using them. We counted at the lowest estimate: 1 GB a day, 30% of it in the background. Cut their data and the money stays yours. Cut Google Play on mobile data too, and your apps update on Wi-Fi only.",
+    "dB": "That's what apps spend of your mobile data in the background, even when you're not using them. Our lowest estimate: 1 GB a day, 30% of it in the background. Cut their data, and Google Play's too, so your apps update on Wi-Fi only.",
     "dBig": "$109",
     "dBigL": "a year, from background data alone",
     "mH": "The moments you want quiet",
@@ -155,7 +177,7 @@ const en = {
     "from": "Quiet from",
     "until": "Until",
     "every": "Every day",
-    "beta": "Beta",
+    "beta": "Coming soon",
     "cH": "Is anyone watching you through your phone?",
     "cB": "Coming to Fortryn: a checkup that shows which apps hold sensitive access, like location, microphone and messages, and explains what to do, in plain words.",
     "cTitle": "Phone checkup",
@@ -191,24 +213,45 @@ const en = {
         "Works on your phone as it is, with no system changes."
       ]
     ],
-    "plH": "The essentials are free. Pro gives you finer control over each app.",
+    "vH": "Our vision: a phone that works for you, on your hours",
+    "vB": "We believe you have the right to switch off from messages while you rest, without switching off your phone. More than a dozen countries already protect this right in their labour laws. We also believe data nobody needs shouldn't be sent at all: every gigabyte travels through networks that run on energy.",
+    "vL": [
+      [
+        "The right to disconnect",
+        "Your rest hours are yours. Messages can wait."
+      ],
+      [
+        "Respect for your attention",
+        "You decide when an app reaches you."
+      ],
+      [
+        "Less waste",
+        "What you don't need isn't sent, so your data plan lasts longer."
+      ]
+    ],
+    "plH": "The essentials are free. Pro gives you more control.",
     "free": "Free",
     "freeP": "For everyone",
     "pro": "Pro",
-    "proP": "Price announced before launch",
+    "proP": "Pay once, no subscription",
     "freeL": [
-      "A switch for every app",
-      "Separate Wi-Fi and mobile data rules",
+      "One switch per app cuts its Wi-Fi and mobile data together",
+      "Cut Wi-Fi only or mobile data only for any app",
       "One schedule for one app, like WhatsApp at night",
-      "A notifications button for every app"
+      "A notifications button for every app",
+      "Turn Fortryn on or off from Quick Settings"
     ],
     "proL": [
       "Everything in Free",
-      "Hours for each app: for example, WhatsApp goes online from 9 to 12 only, then switches off by itself",
+      "Hours for every app: WhatsApp goes online from 9 to 12 only, then switches off by itself"
+    ],
+    "proSoon": [
       "“Clean your notifications”: go through your apps one by one",
       "A monthly notifications review",
-      "Phone checkup (beta): see which apps hold sensitive access"
+      "Phone checkup: see which apps hold sensitive access"
     ],
+    "soon": "Coming soon",
+    "ctaS": "Get early access",
     "fH": "Questions before you start",
     "qa": [
       [
@@ -230,6 +273,14 @@ const en = {
       [
         "Does it work with my other VPN?",
         "Android runs one VPN at a time. Fortryn tells you before it starts, and never replaces yours without asking."
+      ],
+      [
+        "Does Fortryn read my notifications or messages?",
+        "No, never. Fortryn only decides whether an app can go online."
+      ],
+      [
+        "How much does Pro cost?",
+        "You pay once, with no subscription. You'll see the price in your own currency inside the app before you pay."
       ],
       [
         "Do I need an account?",

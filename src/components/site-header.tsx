@@ -30,7 +30,8 @@ export function SiteHeader({ lang, nav, path = "" }: { lang: Locale; nav: Dictio
         <div className="hright">
           <LanguageSwitcher current={lang} label={nav.language} path={path} />
           <a className="btn btn-p hcta" href={`${home}#join`}>
-            {nav.cta}
+            <span className="hl">{nav.cta}</span>
+            <span className="hs">{nav.ctaShort}</span>
           </a>
         </div>
       </div>

@@ -10,6 +10,7 @@ import { ToggleSwitch } from "@/components/landing/toggle-switch";
 import { AppBadge, Icon, Logo } from "@/components/landing/bits";
 import { SceneArt } from "@/components/landing/scene-art";
 import { TrustBackdrop } from "@/components/landing/trust-backdrop";
+import { NoisyApps, Pillars, Vision } from "@/components/landing/sections";
 import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -71,18 +72,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band" id="data">
-          <div className="in split">
-            <div>
-              <h2>{t.dH}</h2>
-              <p className="lede">{t.dB}</p>
-            </div>
-            <div className="ccard dcard">
-              <b className="dbig" dir="ltr">{t.dBig}</b>
-              <p>{t.dBigL}</p>
-            </div>
-          </div>
-        </section>
+        <NoisyApps t={t} lang={lang} />
+
+        <Pillars t={t} />
 
         <Moments t={t} lang={lang} rtl={rtl} />
 
@@ -168,6 +160,35 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
+        <section className="band" id="data">
+          <div className="in split">
+            <div>
+              <h2>{t.dH}</h2>
+              <p className="lede">{t.dB}</p>
+            </div>
+            <div className="ccard dcard">
+              <b className="dbig" dir="ltr">{t.dBig}</b>
+              <p>{t.dBigL}</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="band trust has-art" id="privacy">
+          <TrustBackdrop />
+          <div className="in">
+            <h2>{t.tH}</h2>
+            <div className="tgrid">
+              {t.trust.map(([b, p], n) => (
+                <div key={b} className="titem">
+                  <Icon k={(["local", "account", "ads", "root"] as const)[n]} />
+                  <b>{b}</b>
+                  <p>{p}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="band check has-art room">
           <SceneArt name="calm-shield" className="at-start at-bottom" />
           <div className="in split">
@@ -197,21 +218,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
 
-        <section className="band trust has-art">
-          <TrustBackdrop />
-          <div className="in">
-            <h2>{t.tH}</h2>
-            <div className="tgrid">
-              {t.trust.map(([b, p], n) => (
-                <div key={b} className="titem">
-                  <Icon k={(["local", "account", "ads", "root"] as const)[n]} />
-                  <b>{b}</b>
-                  <p>{p}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Vision t={t} />
 
         <section className="band has-art" id="pricing">
           <SceneArt name="app-hours" className="at-end at-bottom" />
@@ -227,7 +234,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   ))}
                 </ul>
                 <a className="btn btn-g" href="#join">
-                  {t.cta1}
+                  {t.ctaS}
                 </a>
               </div>
               <div className="plan pro">
@@ -242,9 +249,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   {t.proL.map((x) => (
                     <li key={x}>{x}</li>
                   ))}
+                  {t.proSoon.map((x) => (
+                    <li key={x} className="soon">
+                      {x} <span className="soontag">{t.soon}</span>
+                    </li>
+                  ))}
                 </ul>
                 <a className="btn btn-p" href="#join">
-                  {t.cta1}
+                  {t.ctaS}
                 </a>
               </div>
             </div>
