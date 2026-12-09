@@ -27,6 +27,7 @@ const es: Dictionary = {
   },
   "footer": {
     "privacy": "Privacidad",
+    "terms": "Términos",
     "contact": "Contacto",
     "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube y los demás nombres y logotipos de apps son marcas de sus propietarios. Fortryn es independiente: no está afiliado a Meta, ByteDance, Google ni a ninguna otra empresa, y ninguna lo patrocina.",
     "rights": "© 2026 Fortryn"

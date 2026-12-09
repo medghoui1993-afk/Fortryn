@@ -25,6 +25,7 @@ const en = {
   },
   "footer": {
     "privacy": "Privacy",
+    "terms": "Terms",
     "contact": "Contact",
     "affiliation": "WhatsApp, Facebook, Instagram, TikTok, YouTube and other app names and logos are trademarks of their owners. Fortryn is independent and is not affiliated with, endorsed or sponsored by Meta, ByteDance, Google or any other company.",
     "rights": "© 2026 Fortryn"
