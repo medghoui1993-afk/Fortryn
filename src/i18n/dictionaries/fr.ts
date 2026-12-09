@@ -87,11 +87,11 @@ const fr: Dictionary = {
         "Seule l'appli choisie passe hors ligne"
       ]
     ],
-    "dH": "Vos applis consomment votre forfait pendant que le téléphone dort dans votre poche.",
-    "dB": "Elles synchronisent, préchargent des vidéos et téléchargent des mises à jour même quand vous ne les ouvrez pas. Coupez-leur les données mobiles, gardez votre forfait pour les applis que vous utilisez vraiment, et laissez les mises à jour attendre le Wi-Fi.",
-    "dTitle": "Où part votre forfait",
-    "dRows": [["sync", "Consommé en arrière-plan", "Plus de 30 %"], ["price", "Pass 1 Go au Maroc", "10 DH"], ["update", "Mises à jour des applis", "Sur Wi-Fi seulement"], ["signal", "Votre forfait", "Dure plus longtemps"]],
-    "dSrc": "Part de l’arrière-plan mesurée par Opera auprès des utilisateurs de son appli d’économie de données (2015).",
+    "dH": "Les applis en arrière-plan peuvent vous coûter 109 $ par an en données mobiles.",
+    "dB": "Elles synchronisent, préchargent des vidéos et téléchargent des mises à jour même quand vous ne les ouvrez pas. Coupez-leur les données mobiles, et cet argent reste dans votre poche.",
+    "dTitle": "Le calcul, au plus bas",
+    "dRows": [["signal", "Données mobiles par jour", "1 Go"], ["price", "Prix de 1 Go", "1 $"], ["sync", "En arrière-plan (30 %)", "0,3 Go par jour"], ["total", "Perdu en un an", "109 $"]],
+    "dSrc": "0,3 Go × 365 jours × 1 $. La part de 30 % a été mesurée par Opera auprès des utilisateurs de son appli d’économie de données (2015).",
     "mH": "Les moments où vous voulez du calme",
     "mom": {
       "sleep": [

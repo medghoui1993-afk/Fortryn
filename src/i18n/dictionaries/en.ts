@@ -85,11 +85,11 @@ const en = {
         "Only the app you picked goes quiet"
       ]
     ],
-    "dH": "Your apps spend your mobile data while your phone sits in your pocket.",
-    "dB": "Apps sync, preload videos and download updates even when you're not using them. Cut their mobile data, keep it for the apps you actually open, and let updates wait for Wi-Fi.",
-    "dTitle": "Where your data goes",
-    "dRows": [["sync", "Used by apps in the background", "Over 30%"], ["update", "App updates", "Wait for Wi-Fi"], ["signal", "Your data plan", "Lasts longer"]],
-    "dSrc": "Background share measured by Opera among users of its data-saving app (2015).",
+    "dH": "Background apps can cost you $109 a year in mobile data.",
+    "dB": "Apps sync, preload videos and download updates even when you're not using them. Cut their mobile data and that money stays yours.",
+    "dTitle": "The math, at the lowest use",
+    "dRows": [["signal", "Mobile data a day", "1 GB"], ["price", "Price of 1 GB", "$1"], ["sync", "Spent in the background (30%)", "0.3 GB a day"], ["total", "Lost in a year", "$109"]],
+    "dSrc": "0.3 GB × 365 days × $1. The 30% background share was measured by Opera among users of its data-saving app (2015).",
     "mH": "The moments you want quiet",
     "mom": {
       "sleep": [
