@@ -73,10 +73,12 @@ const C: Record<string, [string, string, string]> = {
   roam: ["#FFC53D", "#D98A00", "#FFF6DD"],
   privacy: ["#8B56F9", "#6A1BDC", "#F1EAFF"],
   kids: ["#FF85BC", "#D63F86", "#FFEAF3"],
+  time: ["#4FA8FF", "#1D6FE0", "#E8F3FF"],
+  money: ["#3CCFB8", "#0F9584", "#E3F8F4"],
 };
 const BRAND: [string, string, string] = ["#8B56F9", "#6A1BDC", "#F1EAFF"];
 
-export type IconKey = MomentKey | "local" | "account" | "ads" | "root";
+export type IconKey = MomentKey | "local" | "account" | "ads" | "root" | "time" | "money";
 const G: Record<IconKey, string> = {
   sleep: '<g class="moon"><path class="p" d="M20.8 15.9A8.5 8.5 0 1 1 13.2 3.1 6.8 6.8 0 0 0 20.8 15.9Z"/></g><path class="s star" d="M18.5 2.6l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z"/><path class="s star s2" d="M21.6 8.2l.4 1 1 .4-1 .4-.4 1-.4-1-1-.4 1-.4Z"/>',
   focus: '<path class="s" d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5V16h-17V6.5A1.5 1.5 0 0 1 5 5Z"/><path class="p" d="M1.8 17.2h20.4l-1 1.6a2 2 0 0 1-1.7.9H4.5a2 2 0 0 1-1.7-.9Z"/><g class="lens"><circle class="p" cx="12" cy="10.5" r="3"/><circle class="d" cx="12" cy="10.5" r="1.2"/></g>',
@@ -85,6 +87,8 @@ const G: Record<IconKey, string> = {
   roam: '<circle class="s" cx="10.5" cy="13.5" r="8"/><path class="ds" d="M2.8 13.5h15.4M10.5 5.6c2.2 2.3 2.2 13.5 0 15.8M10.5 5.6c-2.2 2.3-2.2 13.5 0 15.8" style="stroke-width:1.4;stroke-opacity:.55"/><g class="orbit"><path class="p" transform="translate(11.2 -0.6) scale(.56) rotate(45 12 12)" d="M10.5 4.2a1.5 1.5 0 0 1 3 0V9.5l7 4v2l-7-2v4l2 1.5V21l-3.5-1-3.5 1v-2l2-1.5v-4l-7 2v-2l7-4Z"/></g>',
   privacy: '<g class="eye"><path class="s" d="M2.3 12C4.7 7.5 8.1 5.3 12 5.3s7.3 2.2 9.7 6.7c-2.4 4.5-5.8 6.7-9.7 6.7S4.7 16.5 2.3 12Z"/><circle class="p" cx="12" cy="12" r="3.4"/></g><path class="ws slash" pathLength="1" d="M4.5 3.8l15 16.4"/>',
   kids: '<path class="s star" d="M18.4 1.8l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7Z"/><g class="pad"><path class="p" d="M7.3 7.5h9.4a4.8 4.8 0 0 1 4.8 4.8v1.1a3.9 3.9 0 0 1-7 2.4l-.6-.8h-3.8l-.6.8a3.9 3.9 0 0 1-7-2.4v-1.1a4.8 4.8 0 0 1 4.8-4.8Z"/><path class="ds" d="M7.6 10.6v3.2M6 12.2h3.2"/><circle class="d" cx="15.8" cy="11" r="1.1"/><circle class="d" cx="17.8" cy="13" r="1.1"/></g>',
+  time: '<circle class="p" cx="12" cy="12" r="8.6"/><path class="ds" d="M12 7.2V12l3.2 2.1"/><circle class="d" cx="12" cy="12" r="1.2"/>',
+  money: '<circle class="s" cx="14" cy="14" r="7"/><circle class="p" cx="10.5" cy="10.5" r="7"/><path class="ds" d="M10.5 6.6v7.8M12.6 8.3c-.4-.5-1.1-.8-2-.8-1.2 0-2.1.6-2.1 1.5 0 2 4.2 1.1 4.2 3 0 .9-.9 1.5-2.1 1.5-.9 0-1.7-.3-2.1-.9" style="stroke-width:1.6"/>',
   local: '<rect class="s" x="5.8" y="2.2" width="12.4" height="19.6" rx="2.8"/><path class="ws shackle" d="M10.3 11V9.6a1.7 1.7 0 0 1 3.4 0V11" style="stroke-width:1.6"/><rect class="p" x="9" y="10.8" width="6" height="4.8" rx="1.2"/>',
   account: '<circle class="p" cx="12" cy="8" r="3.8"/><path class="p" d="M4.2 20.5a7.8 7.8 0 0 1 15.6 0Z"/><path d="M4 3.5l16 17.5" stroke="var(--c2)" stroke-width="4.6" stroke-linecap="round"/><path class="ws" d="M4 3.5l16 17.5"/>',
   ads: '<path class="p" d="M3.5 10v4a1 1 0 0 0 1 1h2.2l6.3 4.2V4.8L6.7 9H4.5a1 1 0 0 0-1 1Z"/><path class="s" d="M15.6 8.6a4.2 4.2 0 0 1 0 6.8l-1-1.4a2.5 2.5 0 0 0 0-4Z"/><path d="M4 3.5l16 17.5" stroke="var(--c2)" stroke-width="4.6" stroke-linecap="round"/><path class="ws" d="M4 3.5l16 17.5"/>',

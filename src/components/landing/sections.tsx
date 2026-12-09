@@ -46,7 +46,7 @@ const PILLAR_ART = [
   // privacy: a shield with rings
   '<circle cx="130" cy="86" r="34" class="pa-wave"/><circle cx="130" cy="86" r="34" class="pa-wave w2"/><path class="pa-shield" d="M130 54l28 10v20c0 18-12 30-28 36-16-6-28-18-28-36V64Z"/><path class="pa-check" d="M118 86l8 8 16-17"/>',
 ];
-const PILLAR_ICON = ["sleep", "focus", "data", "privacy"] as const;
+const PILLAR_ICON = ["sleep", "time", "money", "privacy"] as const;
 
 export function Pillars({ t }: { t: T }) {
   return (
