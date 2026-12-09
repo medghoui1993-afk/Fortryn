@@ -33,6 +33,31 @@ export const APPS: Record<AppKey, [string[], string, string]> = {
   sc: [["Snapchat", "سناب شات"], "#F7D600", "S"],
   xx: [["X", "إكس"], "#16151C", "X"],
 };
+/* White glyphs drawn for this site, one per app (24×24). Not the apps' official logos. */
+const W = 'fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
+const GLYPHS: Record<AppKey, string> = {
+  wa: '<path d="M12 3.6a8.4 8.4 0 0 0-7.3 12.6L3.6 20.4l4.3-1.1A8.4 8.4 0 1 0 12 3.6Z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9.3 8.6c.3-.3.7-.3.9 0l.8 1.4c.1.3 0 .6-.2.8l-.5.4c.5 1 1.3 1.8 2.3 2.3l.4-.5c.2-.2.5-.3.8-.2l1.4.8c.3.2.3.6 0 .9-.6.7-1.6.9-2.5.5a8 8 0 0 1-3.9-3.9c-.4-.9-.2-1.9.5-2.5Z" fill="#fff"/>',
+  yt: '<rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="#fff"/><path d="M10 9.2l5 2.8-5 2.8z" fill="#E62117"/>',
+  ig: '<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.6" cy="7.4" r="1.1" fill="#fff"/>',
+  tt: `<path d="M14 3.5v11a3.6 3.6 0 1 1-3.1-3.56" ${W} stroke-width="2.4"/><path d="M14 3.5c.6 2.5 2.4 4 5 4.2" ${W} stroke-width="2.4"/>`,
+  sl: `<path d="M9.5 4l-2 16M16.5 4l-2 16M4.5 9h16M3.5 15h16" ${W}/>`,
+  tm: `<path d="M5.5 6.5h11M11 6.5V18" ${W} stroke-width="2.6"/><circle cx="18.5" cy="12.5" r="2.2" fill="#fff"/>`,
+  gm: `<rect x="3" y="6" width="18" height="12.5" rx="2.2" ${W}/><path d="M3.8 7.2l8.2 6.3 8.2-6.3" ${W}/>`,
+  nf: `<path d="M7.5 4v16M16.5 4v16M7.5 4l9 16" ${W} stroke-width="2.6"/>`,
+  mp: '<path d="M12 21.2s-6.6-6.1-6.6-11.2a6.6 6.6 0 0 1 13.2 0c0 5.1-6.6 11.2-6.6 11.2Z" fill="#fff"/><circle cx="12" cy="10" r="2.5" fill="#1A73E8"/>',
+  fl: '<path d="M7.5 3h9v4l-2.2 3.2V20a1 1 0 0 1-1 1h-2.6a1 1 0 0 1-1-1v-9.8L7.5 7Z" fill="#fff"/><circle cx="12" cy="14" r="1.2" fill="#F59F00"/>',
+  ca: `<rect x="5" y="3" width="14" height="18" rx="3" ${W}/><rect x="8" y="6" width="8" height="3" rx="1" fill="#fff"/><g fill="#fff"><circle cx="9" cy="13" r="1.1"/><circle cx="12" cy="13" r="1.1"/><circle cx="15" cy="13" r="1.1"/><circle cx="9" cy="17" r="1.1"/><circle cx="12" cy="17" r="1.1"/><circle cx="15" cy="17" r="1.1"/></g>`,
+  we: '<circle cx="9" cy="9" r="3.6" fill="#FFE58A"/><path d="M8 19.5h9.2a3.6 3.6 0 0 0 .3-7.2 5 5 0 0 0-9.7 1.4A2.9 2.9 0 0 0 8 19.5Z" fill="#fff"/>',
+  pz: '<path d="M5 8.5h3.6a2.1 2.1 0 1 1 4 0H16v3.6a2.1 2.1 0 1 1 0 4V19.5H5Z" fill="#fff"/>',
+  rc: `<path d="M6 21V4" ${W}/><path d="M6 4.5h12.5l-2.4 4 2.4 4H6Z" fill="#fff"/>`,
+  fb: '<path d="M13.4 21v-7.2h2.4l.4-2.9h-2.8V9.1c0-.85.3-1.4 1.5-1.4h1.4V5.1a18 18 0 0 0-2.1-.1c-2.1 0-3.5 1.3-3.5 3.6v2.3H8.3v2.9h2.4V21Z" fill="#fff"/>',
+  sc: '<path d="M12 3.5c2.9 0 4.8 2.1 4.8 4.8v2.2l1.5-.5c.6 0 .8.8.2 1.1l-1.8.8c.4 1.7 1.7 3 3.4 3.4-.3.7-1.2 1-2.3 1.2l-.4 1.1c-1-.2-2 0-2.9.6a4.6 4.6 0 0 1-5 0c-.9-.6-1.9-.8-2.9-.6l-.4-1.1c-1.1-.2-2-.5-2.3-1.2 1.7-.4 3-1.7 3.4-3.4l-1.8-.8c-.6-.3-.4-1.1.2-1.1l1.5.5V8.3c0-2.7 1.9-4.8 4.8-4.8Z" fill="#fff" stroke="#16151C" stroke-width="1.2" stroke-linejoin="round"/>',
+  xx: `<path d="M5.5 4.5l13 15M18.5 4.5l-13 15" ${W} stroke-width="2.4"/>`,
+};
+/** An app glyph as an inline SVG string. */
+export const glyphSvg = (k: AppKey) => `<svg viewBox="0 0 24 24" aria-hidden="true">${GLYPHS[k]}</svg>`;
+/** The same glyph as SVG children, for use inside a bigger SVG. */
+export const glyphInner = (k: AppKey) => GLYPHS[k];
 const LI: Record<Locale, number> = { en: 0, ar: 1, fr: 2, es: 3 };
 export const appName = (k: AppKey, lang: Locale) => {
   const n = APPS[k][0];
@@ -173,7 +198,7 @@ export function sceneSvg(k: MomentKey, lang: Locale, m: string[], rtl: boolean) 
     .map(([a, on], i) => {
       const A = APPS[a];
       return `<g transform="translate(0,${-48 + i * 52})"><rect x="-92" y="-21" width="184" height="42" rx="13" fill="${rowBg}"/>
-<rect x="${rtl ? 52 : -80}" y="-14" width="28" height="28" rx="8" fill="${A[1]}"/><text x="${rtl ? 66 : -66}" y="4.5" text-anchor="middle" class="tl">${A[2]}</text>
+<rect x="${rtl ? 52 : -80}" y="-14" width="28" height="28" rx="8" fill="${A[1]}"/><g transform="translate(${rtl ? 55 : -77},-11) scale(.92)">${GLYPHS[a]}</g>
 <text x="${44 * d}" y="4.5" class="tn" fill="${txt}">${appName(a, lang)}</text>${ssw(p, on, rtl ? -84 : 44, -12, rtl)}</g>`;
     })
     .join("");

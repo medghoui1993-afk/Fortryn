@@ -6,12 +6,12 @@ import { SiteFooter } from "@/components/site-footer";
 import { WaitlistForm } from "@/components/waitlist-form";
 import { Hero } from "@/components/landing/hero";
 import { Moments } from "@/components/landing/moments";
-import { ToggleSwitch } from "@/components/landing/toggle-switch";
-import { AppBadge, Icon, Logo } from "@/components/landing/bits";
+import { HomeScreenMock, ScheduleMock, WelcomeScreen } from "@/components/landing/app-screens";
+import { AppBadge, Icon } from "@/components/landing/bits";
 import { SceneArt } from "@/components/landing/scene-art";
 import { TrustBackdrop } from "@/components/landing/trust-backdrop";
 import { NoisyApps, Pillars, Vision } from "@/components/landing/sections";
-import { APPS, CALL_PATH, PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
+import { APPS, CALL_PATH, PERM_PATHS, appName, glyphSvg, plural, type AppKey } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -53,14 +53,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                       <span
                         key={k}
                         className={`mini${states[r][j] ? "" : " x"}`}
-                        style={{ background: k === "call" ? "#34A853" : APPS[k][1] }}
+                        style={{ backgroundColor: k === "call" ? "#34A853" : APPS[k][1] }}
                       >
                         {k === "call" ? (
                           <svg viewBox="0 0 24 24" fill="#fff">
                             <path d={CALL_PATH} />
                           </svg>
                         ) : (
-                          APPS[k][2]
+                          <span className="mg" dangerouslySetInnerHTML={{ __html: glyphSvg(k) }} />
                         )}
                         <i />
                       </span>
@@ -86,14 +86,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <div className="step">
                 <div className="stepvis">
                   <div className="mphone">
-                    <div className="mscreen welcome">
-                      <Logo id="st" />
-                      <span className="mt">{t.s1t}</span>
-                      <span className="mp">{t.s1p}</span>
-                      <span className="allow" aria-hidden="true">
-                        {t.allow}
-                      </span>
-                    </div>
+                    <WelcomeScreen t={t} />
                   </div>
                 </div>
                 <p className="steptxt">
@@ -104,22 +97,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <div className="step">
                 <div className="stepvis">
                   <div className="mphone">
-                    <div className="mscreen">
-                      {(
-                        [
-                          ["wa", false],
-                          ["yt", true],
-                          ["ig", true],
-                          ["mp", true],
-                        ] as [AppKey, boolean][]
-                      ).map(([k, on]) => (
-                        <div key={k} className="mrow">
-                          <AppBadge k={k} />
-                          <b>{appName(k, lang)}</b>
-                          <ToggleSwitch initial={on} label={appName(k, lang)} />
-                        </div>
-                      ))}
-                    </div>
+                    <HomeScreenMock t={t} lang={lang} />
                   </div>
                 </div>
                 <p className="steptxt">
@@ -130,25 +108,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <div className="step">
                 <div className="stepvis">
                   <div className="mphone">
-                    <div className="mscreen">
-                      <span className="mt">{t.s3t}</span>
-                      <div className="times">
-                        <div className="time">
-                          {t.from}
-                          <b>23:00</b>
-                        </div>
-                        <div className="time">
-                          {t.until}
-                          <b>07:00</b>
-                        </div>
-                      </div>
-                      <span className="daychip">{t.every}</span>
-                      <div className="appchips">
-                        {(["wa", "yt", "ig"] as AppKey[]).map((k) => (
-                          <AppBadge key={k} k={k} />
-                        ))}
-                      </div>
-                    </div>
+                    <ScheduleMock t={t} lang={lang} />
                   </div>
                 </div>
                 <p className="steptxt">

@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
-import { APPS, PLANE_PATH, appName, plural, skyInner, type AppKey } from "@/lib/landing-art";
+import { APPS, PLANE_PATH, glyphSvg, appName, plural, skyInner, type AppKey } from "@/lib/landing-art";
 import { AppBadge, Logo, SwitchVisual } from "./bits";
 import { useHeroConcept, useReducedMotion } from "./use-browser";
 
@@ -21,7 +21,7 @@ const SKY = skyInner();
 
 function pillWord(k: (typeof C2.cycle)[number], t: T, lang: Locale) {
   if (k === "one") return `<span>${t.pre}${t.one}</span>`;
-  return `<span class="badge" style="background:${APPS[k][1]}">${APPS[k][2]}</span><span>${t.pre}${appName(k, lang)}</span>`;
+  return `<span class="badge" style="background-color:${APPS[k][1]}">${glyphSvg(k)}</span><span>${t.pre}${appName(k, lang)}</span>`;
 }
 
 export function Hero({ t, lang, ctaHref }: { t: T; lang: Locale; ctaHref: string }) {

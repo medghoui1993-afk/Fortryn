@@ -1,10 +1,8 @@
-import { APPS, iconInner, iconVars, logoSvg, type AppKey, type IconKey } from "@/lib/landing-art";
+import { APPS, glyphSvg, iconInner, iconVars, logoSvg, type AppKey, type IconKey } from "@/lib/landing-art";
 
 export function AppBadge({ k }: { k: AppKey }) {
   return (
-    <span className="badge" style={{ background: APPS[k][1] }}>
-      {APPS[k][2]}
-    </span>
+    <span className="badge" style={{ backgroundColor: APPS[k][1] }} dangerouslySetInnerHTML={{ __html: glyphSvg(k) }} />
   );
 }
 

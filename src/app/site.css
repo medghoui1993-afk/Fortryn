@@ -423,3 +423,54 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp h2 { text-wrap: balance; }
 .lp .vlist li { border-inline-start: 0; }
 @media (max-width: 400px) { .lp .napps li { width: 76px; } .lp .napps b { font-size: 13px; } }
+
+/* app glyph tiles: soft tactile sheen over the brand colour */
+.lp .badge, .lp .mini { background-image: linear-gradient(rgba(255,255,255,.24), rgba(255,255,255,0) 55%, rgba(0,0,0,.08)); }
+.lp .badge svg { width: 70%; height: 70%; display: block; }
+.lp .mini .mg { display: grid; place-items: center; width: 100%; height: 100%; }
+.lp .mini .mg svg { width: 72%; height: 72%; }
+
+/* three steps: copies of the real app screens */
+.lp .stepvis { height: 400px; }
+.lp .mscreen { font-size: 12px; line-height: 1.45; overflow: hidden; }
+.lp .awelcome { align-items: center; text-align: center; gap: 0; background: linear-gradient(var(--g100), var(--ink25)); padding: 40px 16px 18px; }
+.lp .afloat { margin-top: 18px; animation: lp-float 3.2s ease-in-out infinite; }
+.lp .afloat svg { width: 84px; height: 84px; display: block; }
+.lp .awt { margin-top: 20px; font-size: 19px; font-weight: 600; color: var(--g800); line-height: 1.3; }
+.lp .awb { margin-top: 8px; color: var(--ink700); font-size: 12px; }
+.lp .abtn { margin-top: auto; width: 100%; border-radius: 999px; padding: 10px; background: var(--g600); color: #fff; font-weight: 600; font-size: 13px; text-align: center; }
+.lp .ahome { padding: 14px 10px; gap: 6px; background: var(--ink25); }
+.lp .ahead { display: flex; align-items: center; justify-content: space-between; padding: 2px 4px; }
+.lp .ahead b { font-size: 16px; font-weight: 600; }
+.lp .ahead svg { width: 18px; height: 18px; color: var(--ink700); }
+.lp .acard { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 16px; background: linear-gradient(135deg, #7a2ff0, #4b00a0); color: #fff; }
+.lp .acard .sw { transform: scale(.85); }
+.lp .acard b { display: block; font-size: 13px; font-weight: 600; }
+.lp .acard small { font-size: 11px; opacity: .88; }
+.lp .acols { display: flex; justify-content: flex-end; gap: 4px; padding: 6px 4px 0; color: var(--ink500); font-size: 10px; }
+.lp .acols span { width: 44px; text-align: center; }
+.lp .arow { display: flex; align-items: center; gap: 4px; padding: 6px 4px; border-bottom: 1px solid var(--ink100); }
+.lp .arow .badge { width: 30px; height: 30px; border-radius: 9px; }
+.lp .aname { flex: 1; display: flex; flex-direction: column; padding-inline-start: 6px; }
+.lp .aname b { font-size: 12.5px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lp .aoff { display: flex; gap: 4px; color: #d6334f; margin-top: 2px; }
+.lp .aoff svg { width: 12px; height: 12px; }
+.lp .aclock { width: 44px; display: grid; place-items: center; flex: none; }
+.lp .aclock svg { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--g50); color: var(--g600); box-sizing: border-box; }
+.lp .aclock.on svg { background: var(--g200); color: var(--g800); }
+.lp .arow .sw { transform: scale(.78); margin-inline: -4px; }
+.lp .asched { padding: 0; gap: 0; position: relative; background: var(--ink25); }
+.lp .ascrim { padding: 20px 10px; opacity: .35; flex: 1; }
+.lp .asheet { position: absolute; inset: auto 0 0 0; background: #fff; border-radius: 22px 22px 0 0; padding: 8px 14px 16px; display: flex; flex-direction: column; gap: 7px; box-shadow: 0 -12px 30px -18px rgba(27,0,64,.45); }
+.lp .agrip { align-self: center; width: 32px; height: 4px; border-radius: 4px; background: var(--ink200); margin-bottom: 4px; }
+.lp .ast { font-size: 15px; font-weight: 600; }
+.lp .asb { color: var(--ink700); font-size: 11px; }
+.lp .asteps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 2px; }
+.lp .astep { display: flex; flex-direction: column; align-items: center; background: var(--g50); border-radius: 12px; padding: 6px 2px; }
+.lp .astep small { color: var(--ink500); font-size: 10px; }
+.lp .astep > span { display: flex; align-items: center; gap: 4px; direction: ltr; }
+.lp .astep i { font-style: normal; width: 18px; height: 18px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 12px; color: var(--ink700); }
+.lp .astep b { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.lp .atot { text-align: center; color: #d6334f; font-size: 11.5px; }
+.lp .asched .abtn { margin-top: 2px; }
+@media (prefers-reduced-motion: reduce) { .lp .afloat { animation: none; } }
