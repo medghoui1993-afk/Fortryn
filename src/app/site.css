@@ -228,7 +228,9 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp .crow .ct svg { width: 20px; height: 20px; }
 .lp .crow b { flex: 1; font-weight: 500; font-size: 16px; }
 .lp .crow span { font-size: 14px; color: var(--ink700); white-space: nowrap; }
-.lp .dsrc { margin: 10px 6px 0; font-size: 12px; line-height: 1.5; color: var(--ink500); }
+.lp .dcard { align-items: center; justify-content: center; text-align: center; padding: 40px 22px; }
+.lp .dbig { font-size: clamp(56px, 14vw, 88px); line-height: 1; font-weight: 700; color: var(--g700); letter-spacing: -0.02em; }
+.lp .dcard p { margin: 10px 0 0; font-size: 16px; color: var(--ink700); }
 
 /* trust */
 .lp .trust { background: linear-gradient(160deg,#4b12b8,#2a0866); color: #fff; }

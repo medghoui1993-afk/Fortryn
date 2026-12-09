@@ -85,11 +85,10 @@ const en = {
         "Only the app you picked goes quiet"
       ]
     ],
-    "dH": "Background apps can cost you $109 a year in mobile data.",
-    "dB": "Apps sync, preload videos and download updates even when you're not using them. Cut their mobile data and that money stays yours.",
-    "dTitle": "The math, at the lowest use",
-    "dRows": [["signal", "Mobile data a day", "1 GB"], ["price", "Price of 1 GB", "$1"], ["sync", "Spent in the background (30%)", "0.3 GB a day"], ["total", "Lost in a year", "$109"]],
-    "dSrc": "0.3 GB × 365 days × $1. The 30% background share was measured by Opera among users of its data-saving app (2015).",
+    "dH": "Save over $109 a year with Fortryn.",
+    "dB": "That's what apps spend of your mobile data while they run in the background, syncing and preloading videos even when you're not using them. We counted at the lowest estimate: 1 GB a day, 30% of it in the background. Cut their data and the money stays yours.",
+    "dBig": "$109",
+    "dBigL": "a year, from background data alone",
     "mH": "The moments you want quiet",
     "mom": {
       "sleep": [

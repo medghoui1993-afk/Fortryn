@@ -87,11 +87,10 @@ const fr: Dictionary = {
         "Seule l'appli choisie passe hors ligne"
       ]
     ],
-    "dH": "Les applis en arrière-plan peuvent vous coûter 109 $ par an en données mobiles.",
-    "dB": "Elles synchronisent, préchargent des vidéos et téléchargent des mises à jour même quand vous ne les ouvrez pas. Coupez-leur les données mobiles, et cet argent reste dans votre poche.",
-    "dTitle": "Le calcul, au plus bas",
-    "dRows": [["signal", "Données mobiles par jour", "1 Go"], ["price", "Prix de 1 Go", "1 $"], ["sync", "En arrière-plan (30 %)", "0,3 Go par jour"], ["total", "Perdu en un an", "109 $"]],
-    "dSrc": "0,3 Go × 365 jours × 1 $. La part de 30 % a été mesurée par Opera auprès des utilisateurs de son appli d’économie de données (2015).",
+    "dH": "Économisez plus de 109 $ par an avec Fortryn.",
+    "dB": "C’est ce que vos applis consomment en données mobiles en arrière-plan : elles synchronisent et préchargent des vidéos même quand vous ne les ouvrez pas. Estimation basse : 1 Go par jour, dont 30 % en arrière-plan. Coupez-leur les données, et cet argent reste dans votre poche.",
+    "dBig": "109 $",
+    "dBigL": "par an, rien qu’en arrière-plan",
     "mH": "Les moments où vous voulez du calme",
     "mom": {
       "sleep": [

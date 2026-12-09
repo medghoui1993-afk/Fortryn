@@ -87,11 +87,10 @@ const es: Dictionary = {
         "Solo se desconecta la app que elegiste"
       ]
     ],
-    "dH": "Las apps en segundo plano pueden costarte 109 dólares al año en datos móviles.",
-    "dB": "Sincronizan, precargan videos y descargan actualizaciones aunque no las uses. Córtales los datos móviles y ese dinero se queda contigo.",
-    "dTitle": "La cuenta, con el uso más bajo",
-    "dRows": [["signal", "Datos móviles al día", "1 GB"], ["price", "Precio de 1 GB", "1 dólar"], ["sync", "En segundo plano (30 %)", "0,3 GB al día"], ["total", "Perdido en un año", "109 dólares"]],
-    "dSrc": "0,3 GB × 365 días × 1 dólar. El 30 % lo midió Opera entre los usuarios de su app de ahorro de datos (2015).",
+    "dH": "Ahorra más de 109 dólares al año con Fortryn.",
+    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano: sincronizan y precargan videos aunque no las uses. Lo calculamos con la estimación más baja, 1 GB al día, con el 30 % en segundo plano. Córtales los datos y ese dinero se queda contigo.",
+    "dBig": "109 US$",
+    "dBigL": "al año, solo en segundo plano",
     "mH": "Los momentos en los que quieres calma",
     "mom": {
       "sleep": [
