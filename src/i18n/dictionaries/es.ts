@@ -73,7 +73,7 @@ const es: Dictionary = {
       ]
     ],
     "pH": "¿Apagas todo internet por una sola app?",
-    "pB": "Apagas el Wi-Fi y pierdes también las llamadas y los mapas. Activas No molestar y se ocultan las notificaciones, pero los mensajes siguen llegando. Android no tiene un interruptor para una sola app. Fortryn lo añade.",
+    "pB": "Apagar el Wi-Fi también corta tus mapas y llamadas. «No molestar» oculta las notificaciones, pero los mensajes siguen llegando. Prueba las tres y mira la diferencia.",
     "cmp": [
       [
         "Wi-Fi apagado",
@@ -88,6 +88,13 @@ const es: Dictionary = {
         "Solo se desconecta la app que elegiste"
       ]
     ],
+    "pTry": "Toca para comparar",
+    "pMsg": {
+      "zero": "Ningún mensaje",
+      "one": "Llegó 1 mensaje",
+      "two": "Llegaron 2 mensajes",
+      "other": "Llegaron {n} mensajes"
+    },
     "apH": "Estas apps se llevan más de tu día de lo que crees",
     "apB": "Están hechas para que no las sueltes, y sus notificaciones no paran. Con Fortryn, tú decides cuándo se conecta cada una.",
     "pilH": "Lo que Fortryn te devuelve",

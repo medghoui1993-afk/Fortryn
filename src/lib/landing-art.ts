@@ -9,7 +9,7 @@ import type { Locale } from "@/i18n/config";
 export type MomentKey = "sleep" | "focus" | "after" | "data" | "roam" | "privacy" | "kids";
 export type AppKey =
   | "wa" | "yt" | "ig" | "tt" | "sl" | "tm" | "gm" | "nf" | "mp" | "fl" | "ca" | "we" | "pz" | "rc"
-  | "fb" | "sc" | "xx";
+  | "fb" | "sc" | "xx" | "ph";
 
 export const MOMENT_KEYS: MomentKey[] = ["sleep", "focus", "after", "data", "roam", "privacy", "kids"];
 
@@ -32,6 +32,7 @@ export const APPS: Record<AppKey, [string[], string, string]> = {
   fb: [["Facebook", "فيسبوك"], "#1877F2", "f"],
   sc: [["Snapchat", "سناب شات"], "#F7D600", "S"],
   xx: [["X", "إكس"], "#16151C", "X"],
+  ph: [["Phone", "الهاتف", "Téléphone", "Teléfono"], "#34A853", "P"],
 };
 /* White glyphs drawn for this site, one per app (24×24). Not the apps' official logos. */
 const W = 'fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
@@ -53,6 +54,7 @@ const GLYPHS: Record<AppKey, string> = {
   fb: '<path d="M13.4 21v-7.2h2.4l.4-2.9h-2.8V9.1c0-.85.3-1.4 1.5-1.4h1.4V5.1a18 18 0 0 0-2.1-.1c-2.1 0-3.5 1.3-3.5 3.6v2.3H8.3v2.9h2.4V21Z" fill="#fff"/>',
   sc: '<path d="M12 3.5c2.9 0 4.8 2.1 4.8 4.8v2.2l1.5-.5c.6 0 .8.8.2 1.1l-1.8.8c.4 1.7 1.7 3 3.4 3.4-.3.7-1.2 1-2.3 1.2l-.4 1.1c-1-.2-2 0-2.9.6a4.6 4.6 0 0 1-5 0c-.9-.6-1.9-.8-2.9-.6l-.4-1.1c-1.1-.2-2-.5-2.3-1.2 1.7-.4 3-1.7 3.4-3.4l-1.8-.8c-.6-.3-.4-1.1.2-1.1l1.5.5V8.3c0-2.7 1.9-4.8 4.8-4.8Z" fill="#fff" stroke="#16151C" stroke-width="1.2" stroke-linejoin="round"/>',
   xx: `<path d="M5.5 4.5l13 15M18.5 4.5l-13 15" ${W} stroke-width="2.4"/>`,
+  ph: '<path transform="translate(1.2 1.2) scale(.9)" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z" fill="#fff"/>',
 };
 /** An app glyph as an inline SVG string. */
 export const glyphSvg = (k: AppKey) => `<svg viewBox="0 0 24 24" aria-hidden="true">${GLYPHS[k]}</svg>`;

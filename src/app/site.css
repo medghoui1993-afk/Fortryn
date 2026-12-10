@@ -474,3 +474,39 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp .atot { text-align: center; color: #d6334f; font-size: 11.5px; }
 .lp .asched .abtn { margin-top: 2px; }
 @media (prefers-reduced-motion: reduce) { .lp .afloat { animation: none; } }
+
+/* Arabic headings: room for shadda and hamza between lines */
+.lp:lang(ar) h2 { line-height: 1.5; }
+
+/* problem: one phone, three ways */
+.lp .pdemo { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.lp .pseg { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--ink25); border: 1px solid var(--ink100); max-width: 100%; }
+.lp .pseg button { border: 0; background: none; border-radius: 999px; padding: 9px 14px; font-size: 14px; font-weight: 600; color: var(--ink700); white-space: nowrap; transition: background .25s, color .25s, box-shadow .25s; }
+.lp .pseg button[aria-selected=true] { background: #fff; color: var(--ink900); box-shadow: 0 6px 16px -10px rgba(52,0,115,.45); }
+.lp .pseg button.me[aria-selected=true] { background: var(--g600); color: #fff; }
+@media (max-width: 420px) { .lp .pseg button { padding: 8px 10px; font-size: 13px; } }
+.lp .pphone { width: 270px; max-width: 100%; border-radius: 38px; padding: 9px; background: linear-gradient(145deg,#4c4486,#15112e); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.2), 0 30px 60px -36px rgba(52,0,115,.6); }
+.lp .pscreen { border-radius: 30px; padding: 14px 18px 20px; min-height: 300px; display: flex; flex-direction: column; gap: 18px; background: linear-gradient(170deg, var(--g100), #fff 70%); transition: background .4s; }
+.lp .pphone[data-way="0"] .pscreen { background: linear-gradient(170deg, #ecebf2, #fff 70%); }
+.lp .pstat { display: flex; justify-content: space-between; align-items: center; font: 600 13px var(--font-latin), sans-serif; color: var(--ink900); direction: ltr; }
+.lp .pico { display: grid; place-items: center; width: 20px; height: 20px; color: var(--off); animation: lp-cap .5s ease; }
+.lp .pico svg { width: 18px; height: 18px; }
+.lp .pphone[data-way="1"] .pico { color: var(--ink700); }
+.lp .pgridapps { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px 10px; }
+.lp .ptile { display: flex; flex-direction: column; align-items: center; gap: 6px; transition: opacity .35s, filter .35s; }
+.lp .ptile small { font-size: 12px; color: var(--ink700); }
+.lp .ptile.off { opacity: .45; filter: grayscale(1); }
+.lp .pbadge { position: relative; }
+.lp .pbadge .badge { width: 56px; height: 56px; border-radius: 16px; }
+.lp .pcount { position: absolute; top: -7px; inset-inline-end: -7px; min-width: 22px; height: 22px; border-radius: 999px; background: var(--off); color: #fff; font: 700 12px/22px var(--font-latin), sans-serif; text-align: center; font-style: normal; border: 2px solid #fff; animation: lp-pop .35s var(--spring); }
+.lp .pmoon { position: absolute; bottom: -5px; inset-inline-end: -5px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(27,0,64,.25); }
+.lp .pmoon::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; background: var(--off); }
+.lp .pnote { margin-top: auto; text-align: center; font-size: 13.5px; font-weight: 500; border-radius: 14px; padding: 10px 12px; animation: lp-cap .5s ease; }
+.lp .pnote.w0 { background: var(--offSoft); color: #a3183a; }
+.lp .pnote.w1 { background: #fff4d6; color: #5c3d00; }
+.lp .pnote.w2 { background: var(--onSoft); color: #12663a; }
+@keyframes lp-pop { from { transform: scale(.4); } }
+@media (prefers-reduced-motion: reduce) { .lp .pcount, .lp .pico, .lp .pnote { animation: none; } }
+.lp .ptile.off { opacity: 1; filter: none; }
+.lp .ptile.off .badge, .lp .ptile.off small { opacity: .45; filter: grayscale(1); }
+.lp .pnote { min-height: 3.6em; display: flex; align-items: center; justify-content: center; }

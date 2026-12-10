@@ -71,7 +71,7 @@ const en = {
       ]
     ],
     "pH": "Turning off all your internet to quiet one app?",
-    "pB": "Turn off Wi-Fi and you lose calls and maps with it. Turn on Do Not Disturb and the notifications hide, but the messages still arrive. Android has no off switch for a single app. Fortryn adds one.",
+    "pB": "Turning off Wi-Fi cuts your maps and calls too. Do Not Disturb hides the notifications, but the messages still arrive. Try all three and see the difference.",
     "cmp": [
       [
         "Wi-Fi off",
@@ -86,6 +86,13 @@ const en = {
         "Only the app you picked goes quiet"
       ]
     ],
+    "pTry": "Tap to compare",
+    "pMsg": {
+      "zero": "No messages yet",
+      "one": "1 message arrived",
+      "two": "2 messages arrived",
+      "other": "{n} messages arrived"
+    },
     "apH": "These apps take more of your day than you think",
     "apB": "They're made to keep you watching, and their notifications never stop. With Fortryn, you decide when each one can go online.",
     "pilH": "What Fortryn gives back to you",

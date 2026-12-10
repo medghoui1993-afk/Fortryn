@@ -10,8 +10,9 @@ import { HomeScreenMock, ScheduleMock, WelcomeScreen } from "@/components/landin
 import { AppBadge, Icon } from "@/components/landing/bits";
 import { SceneArt } from "@/components/landing/scene-art";
 import { TrustBackdrop } from "@/components/landing/trust-backdrop";
+import { ProblemDemo } from "@/components/landing/problem-demo";
 import { NoisyApps, Pillars, Vision } from "@/components/landing/sections";
-import { APPS, CALL_PATH, PERM_PATHS, appName, glyphSvg, plural, type AppKey } from "@/lib/landing-art";
+import { PERM_PATHS, appName, plural } from "@/lib/landing-art";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -20,13 +21,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const t = d.landing;
   const rtl = dirFor(lang) === "rtl";
 
-  // Problem section: which of [WhatsApp, YouTube, Maps, Calls] stay online per approach.
-  const states = [
-    [0, 0, 0, 0],
-    [1, 1, 1, 1],
-    [0, 1, 1, 1],
-  ];
-  const minis = ["wa", "yt", "mp", "call"] as const;
   const counts = [4, 2, 1, 1];
 
   return (
@@ -43,32 +37,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <h2>{t.pH}</h2>
               <p className="lede">{t.pB}</p>
             </div>
-            <div className="cmp">
-              {t.cmp.map(([b, p], r) => (
-                <div key={b} className={`cmprow${r === 2 ? " me" : ""}`}>
-                  <b>{b}</b>
-                  <p>{p}</p>
-                  <div className="dots4" aria-hidden="true">
-                    {minis.map((k, j) => (
-                      <span
-                        key={k}
-                        className={`mini${states[r][j] ? "" : " x"}`}
-                        style={{ backgroundColor: k === "call" ? "#34A853" : APPS[k][1] }}
-                      >
-                        {k === "call" ? (
-                          <svg viewBox="0 0 24 24" fill="#fff">
-                            <path d={CALL_PATH} />
-                          </svg>
-                        ) : (
-                          <span className="mg" dangerouslySetInnerHTML={{ __html: glyphSvg(k) }} />
-                        )}
-                        <i />
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
+            <ProblemDemo t={t} lang={lang} />
           </div>
         </section>
 

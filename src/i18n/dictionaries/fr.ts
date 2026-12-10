@@ -73,7 +73,7 @@ const fr: Dictionary = {
       ]
     ],
     "pH": "Vous coupez tout internet pour une seule appli ?",
-    "pB": "Coupez le Wi-Fi, et vous perdez aussi les appels et les cartes. Activez Ne pas déranger, et les notifications se cachent, mais les messages arrivent quand même. Android n’a pas d’interrupteur pour une seule appli. Fortryn en ajoute un.",
+    "pB": "Couper le Wi-Fi coupe aussi vos cartes et vos appels. « Ne pas déranger » masque les notifications, mais les messages arrivent quand même. Essayez les trois et voyez la différence.",
     "cmp": [
       [
         "Wi-Fi coupé",
@@ -88,6 +88,13 @@ const fr: Dictionary = {
         "Seule l’appli choisie passe hors ligne"
       ]
     ],
+    "pTry": "Touchez pour comparer",
+    "pMsg": {
+      "zero": "Aucun message",
+      "one": "1 message est arrivé",
+      "two": "2 messages sont arrivés",
+      "other": "{n} messages sont arrivés"
+    },
     "apH": "Ces applis prennent plus de votre journée que vous ne le pensez",
     "apB": "Elles sont faites pour vous retenir, et leurs notifications ne s’arrêtent jamais. Avec Fortryn, c’est vous qui décidez quand chacune se connecte.",
     "pilH": "Ce que Fortryn vous rend",
