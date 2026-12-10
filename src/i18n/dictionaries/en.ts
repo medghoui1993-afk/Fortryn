@@ -71,11 +71,11 @@ const en = {
       ]
     ],
     "pH": "Turning off all your internet to quiet one app?",
-    "pB": "Turning off Wi-Fi cuts your maps and calls too. Do Not Disturb hides the notifications, but the messages still arrive. Try all three and see the difference.",
+    "pB": "Turning off the internet cuts your maps and WhatsApp calls too. Do Not Disturb hides the notifications, but the messages still arrive. Try all three and see the difference.",
     "cmp": [
       [
-        "Wi-Fi off",
-        "Every app drops, calls and maps included"
+        "Internet off",
+        "Every app drops, maps and WhatsApp calls included"
       ],
       [
         "Do Not Disturb",
@@ -107,17 +107,17 @@ const en = {
       ],
       [
         "Money",
-        "Over $109 a year stays with you instead of going to background data."
+        "About $109 a year could stay with you instead of going to background data."
       ],
       [
         "Privacy",
         "An app you cut off sends nothing, and your settings never leave your phone."
       ]
     ],
-    "dH": "Save over $109 a year with Fortryn.",
-    "dB": "That's what apps spend of your mobile data in the background, even when you're not using them. Our lowest estimate: 1 GB a day, 30% of it in the background. Cut their data, and Google Play's too, so your apps update on Wi-Fi only.",
+    "dH": "Fortryn could save you about $109 a year.",
+    "dB": "Apps use your mobile data in the background, even when you're not using them. Block 0.3 GB of that a day and it adds up to about $109 a year, counting $1 per GB. Your real savings depend on your plan. Cut their data, and Google Play's too, so your apps update on Wi-Fi only.",
     "dBig": "$109",
-    "dBigL": "a year, from background data alone",
+    "dBigL": "a year, roughly, at $1 per GB",
     "mH": "The moments you want quiet",
     "mom": {
       "sleep": [
@@ -173,10 +173,11 @@ const en = {
     "sH": "Three steps, then forget about it",
     "sSub": "Setup takes under a minute.",
     "steps": [
-      "Install Fortryn and allow it once.",
+      "Install Fortryn and approve its local VPN once.",
       "Flip the switch of the app you want quiet.",
       "Pick the hours. Fortryn flips the switch on time, every day."
     ],
+    "stepWhy": "Why this permission?",
     "ui": {
       "wT": "Every app has its hours.",
       "wB": "Pick the apps that pull you away and cut their internet whenever you want. No root, and your settings never leave your phone.",
@@ -252,13 +253,13 @@ const en = {
     "freeL": [
       "One switch per app cuts its Wi-Fi and mobile data together",
       "Cut Wi-Fi only or mobile data only for any app",
-      "One schedule for one app, like WhatsApp at night",
-      "A notifications button for every app",
+      "One daily schedule for one app, like WhatsApp at night",
+      "Open any app's notification settings in one tap",
       "Turn Fortryn on or off from Quick Settings"
     ],
     "proL": [
       "Everything in Free",
-      "Hours for every app: WhatsApp goes online from 9 to 12 only, then switches off by itself"
+      "Cut WhatsApp at night and YouTube during work, each app on its own schedule"
     ],
     "proSoon": [
       "“Clean your notifications”: go through your apps one by one",

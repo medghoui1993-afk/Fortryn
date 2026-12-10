@@ -73,11 +73,11 @@ const es: Dictionary = {
       ]
     ],
     "pH": "¿Apagas todo internet por una sola app?",
-    "pB": "Apagar el Wi-Fi también corta tus mapas y llamadas. «No molestar» oculta las notificaciones, pero los mensajes siguen llegando. Prueba las tres y mira la diferencia.",
+    "pB": "Apagar internet también corta tus mapas y tus llamadas de WhatsApp. «No molestar» oculta las notificaciones, pero los mensajes siguen llegando. Prueba las tres y mira la diferencia.",
     "cmp": [
       [
-        "Wi-Fi apagado",
-        "Todas las apps se cortan, llamadas y mapas incluidos"
+        "Internet apagado",
+        "Todas las apps se cortan, mapas y llamadas de WhatsApp incluidos"
       ],
       [
         "No molestar",
@@ -109,17 +109,17 @@ const es: Dictionary = {
       ],
       [
         "Dinero",
-        "Más de 109 US$ al año se quedan contigo en vez de irse en datos en segundo plano."
+        "Unos 109 US$ al año pueden quedarse contigo en vez de irse en datos en segundo plano."
       ],
       [
         "Privacidad",
         "Una app cortada no envía nada, y tus ajustes nunca salen de tu teléfono."
       ]
     ],
-    "dH": "Ahorra más de 109 dólares al año con Fortryn.",
-    "dB": "Es lo que tus apps gastan en datos móviles en segundo plano, aunque no las uses. Con la estimación más baja: 1 GB al día, con el 30 % en segundo plano. Córtales los datos, y también a Google Play Store, y tus apps solo se actualizarán con Wi-Fi.",
+    "dH": "Fortryn puede ahorrarte unos 109 dólares al año.",
+    "dB": "Tus apps gastan datos móviles en segundo plano, aunque no las uses. Si bloqueas 0,3 GB al día, son unos 109 dólares al año, contando 1 dólar por GB. El ahorro real depende de tu plan. Córtales los datos, y también a Google Play Store, y tus apps solo se actualizarán con Wi-Fi.",
     "dBig": "109 US$",
-    "dBigL": "al año, solo en segundo plano",
+    "dBigL": "al año aprox., a 1 dólar por GB",
     "mH": "Los momentos en los que quieres calma",
     "mom": {
       "sleep": [
@@ -175,10 +175,11 @@ const es: Dictionary = {
     "sH": "Tres pasos, y te olvidas",
     "sSub": "Se configura en menos de un minuto.",
     "steps": [
-      "Instala Fortryn y dale permiso una vez.",
+      "Instala Fortryn y acepta una vez su VPN local.",
       "Desliza el interruptor de la app que quieres desconectar.",
       "Elige las horas. Fortryn mueve el interruptor cada día, a su hora."
     ],
+    "stepWhy": "¿Por qué este permiso?",
     "ui": {
       "wT": "Cada app tiene su horario.",
       "wB": "Elige las apps que te distraen de lo importante y córtales internet cuando quieras. Sin root, y tu configuración nunca sale de tu teléfono.",
@@ -254,13 +255,13 @@ const es: Dictionary = {
     "freeL": [
       "Un interruptor por app corta su Wi-Fi y sus datos móviles a la vez",
       "Corta solo el Wi-Fi o solo los datos móviles de cualquier app",
-      "Un horario para una app, como WhatsApp por la noche",
-      "Un botón de notificaciones para cada app",
+      "Un horario diario para una app, como WhatsApp por la noche",
+      "Abre los ajustes de notificaciones de cualquier app con un toque",
       "Activa o detén Fortryn desde la configuración rápida"
     ],
     "proL": [
       "Todo lo de Gratis",
-      "Horarios para cada app: WhatsApp se conecta solo de 9 a 12 y luego se apaga solo"
+      "Corta WhatsApp de noche y YouTube durante el trabajo: cada app con su propio horario"
     ],
     "proSoon": [
       "«Limpia tus notificaciones»: repasa tus apps una por una",

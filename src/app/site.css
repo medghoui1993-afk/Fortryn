@@ -510,3 +510,7 @@ html:not([data-hero="2"]) .lp .concept[data-c="1"], html[data-hero="2"] .lp .con
 .lp .ptile.off { opacity: 1; filter: none; }
 .lp .ptile.off .badge, .lp .ptile.off small { opacity: .45; filter: grayscale(1); }
 .lp .pnote { min-height: 3.6em; display: flex; align-items: center; justify-content: center; }
+/* Pricing: one shared call to action after both plans; step 1 links to the VPN answer. */
+.lp .plancta { display: flex; justify-content: center; margin-top: 28px; max-width: 900px; }
+.lp .steplink { color: var(--g700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.lp .prorow + .prorow { margin-top: -8px; }

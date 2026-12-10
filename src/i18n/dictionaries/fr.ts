@@ -73,11 +73,11 @@ const fr: Dictionary = {
       ]
     ],
     "pH": "Vous coupez tout internet pour une seule appli ?",
-    "pB": "Couper le Wi-Fi coupe aussi vos cartes et vos appels. « Ne pas déranger » masque les notifications, mais les messages arrivent quand même. Essayez les trois et voyez la différence.",
+    "pB": "Couper internet coupe aussi vos cartes et vos appels WhatsApp. « Ne pas déranger » masque les notifications, mais les messages arrivent quand même. Essayez les trois et voyez la différence.",
     "cmp": [
       [
-        "Wi-Fi coupé",
-        "Toutes les applis décrochent, appels et cartes compris"
+        "Internet coupé",
+        "Toutes les applis décrochent, cartes et appels WhatsApp compris"
       ],
       [
         "Ne pas déranger",
@@ -109,17 +109,17 @@ const fr: Dictionary = {
       ],
       [
         "De l’argent",
-        "Plus de 109 $ par an restent dans votre poche au lieu de partir en données d’arrière-plan."
+        "Environ 109 $ par an peuvent rester dans votre poche au lieu de partir en données d’arrière-plan."
       ],
       [
         "Votre vie privée",
         "Une appli coupée n’envoie rien, et vos réglages ne quittent jamais votre téléphone."
       ]
     ],
-    "dH": "Économisez plus de 109 $ par an avec Fortryn.",
-    "dB": "C’est ce que vos applis consomment en données mobiles en arrière-plan, même quand vous ne les ouvrez pas. Estimation basse : 1 Go par jour, dont 30 % en arrière-plan. Coupez-leur les données, et celles du Google Play Store aussi : vos applis ne se mettront à jour qu’en Wi-Fi.",
+    "dH": "Fortryn peut vous faire économiser environ 109 $ par an.",
+    "dB": "Vos applis consomment des données mobiles en arrière-plan, même quand vous ne les ouvrez pas. Bloquez-en 0,3 Go par jour, et cela représente environ 109 $ par an, à 1 $ le Go. L’économie réelle dépend de votre forfait. Coupez-leur les données, et celles du Google Play Store aussi : vos applis ne se mettront à jour qu’en Wi-Fi.",
     "dBig": "109 $",
-    "dBigL": "par an, rien qu’en arrière-plan",
+    "dBigL": "par an environ, à 1 $ le Go",
     "mH": "Les moments où vous voulez du calme",
     "mom": {
       "sleep": [
@@ -175,10 +175,11 @@ const fr: Dictionary = {
     "sH": "Trois étapes, puis vous l’oubliez",
     "sSub": "La configuration prend moins d’une minute.",
     "steps": [
-      "Installez Fortryn et autorisez-le une fois.",
+      "Installez Fortryn et acceptez une fois son VPN local.",
       "Basculez l’interrupteur de l’appli à mettre hors ligne.",
       "Choisissez les horaires. Fortryn bascule l’interrupteur chaque jour, à l’heure."
     ],
+    "stepWhy": "Pourquoi cette autorisation ?",
     "ui": {
       "wT": "Chaque appli a ses horaires.",
       "wB": "Choisissez les applis qui vous détournent de l’essentiel, et coupez-leur internet quand vous le voulez. Sans root, et vos réglages ne quittent jamais votre téléphone.",
@@ -254,13 +255,13 @@ const fr: Dictionary = {
     "freeL": [
       "Un interrupteur par appli coupe son Wi-Fi et ses données mobiles ensemble",
       "Coupez seulement le Wi-Fi ou seulement les données mobiles d’une appli",
-      "Un horaire pour une appli, comme WhatsApp la nuit",
-      "Un bouton notifications pour chaque appli",
+      "Un horaire quotidien pour une appli, comme WhatsApp la nuit",
+      "Ouvrez les réglages de notifications de n’importe quelle appli en un geste",
       "Activez ou coupez Fortryn depuis les réglages rapides"
     ],
     "proL": [
       "Tout ce qui est dans Gratuit",
-      "Des horaires pour chaque appli : WhatsApp se connecte de 9 h à 12 h seulement, puis se coupe tout seul"
+      "Coupez WhatsApp la nuit et YouTube pendant le travail : chaque appli a son propre horaire"
     ],
     "proSoon": [
       "« Nettoyez vos notifications » : passez vos applis en revue une par une",

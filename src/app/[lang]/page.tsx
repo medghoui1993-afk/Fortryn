@@ -12,7 +12,13 @@ import { SceneArt } from "@/components/landing/scene-art";
 import { TrustBackdrop } from "@/components/landing/trust-backdrop";
 import { ProblemDemo } from "@/components/landing/problem-demo";
 import { NoisyApps, Pillars, Vision } from "@/components/landing/sections";
-import { PERM_PATHS, appName, plural } from "@/lib/landing-art";
+import { PERM_PATHS, appName, plural, type AppKey } from "@/lib/landing-art";
+
+// Pro sells "every app has its hours": show two apps on two different schedules.
+const PRO_ROWS: [AppKey, string][] = [
+  ["wa", "23:00–07:00"],
+  ["yt", "09:00–17:00"],
+];
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -60,7 +66,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 </div>
                 <p className="steptxt">
                   <span className="stepnum">1</span>
-                  <span>{t.steps[0]}</span>
+                  <span>
+                    {t.steps[0]} <a className="steplink" href="#faq-vpn">{t.stepWhy}</a>
+                  </span>
                 </p>
               </div>
               <div className="step">
@@ -162,18 +170,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                     <li key={x}>{x}</li>
                   ))}
                 </ul>
-                <a className="btn btn-g" href="#join">
-                  {t.ctaS}
-                </a>
               </div>
               <div className="plan pro">
                 <h3>{t.pro}</h3>
                 <p className="price">{t.proP}</p>
-                <div className="prorow">
-                  <AppBadge k="wa" />
-                  <b>{appName("wa", lang)}</b>
-                  <span className="timer">09:00–12:00</span>
-                </div>
+                {PRO_ROWS.map(([k, h]) => (
+                  <div className="prorow" key={k}>
+                    <AppBadge k={k} />
+                    <b>{appName(k, lang)}</b>
+                    <span className="timer">{h}</span>
+                  </div>
+                ))}
                 <ul>
                   {t.proL.map((x) => (
                     <li key={x}>{x}</li>
@@ -184,10 +191,12 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                     </li>
                   ))}
                 </ul>
-                <a className="btn btn-p" href="#join">
-                  {t.ctaS}
-                </a>
               </div>
+            </div>
+            <div className="plancta">
+              <a className="btn btn-p" href="#join">
+                {t.cta1}
+              </a>
             </div>
           </div>
         </section>
@@ -198,7 +207,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <h2>{t.fH}</h2>
             <div className="qa">
               {t.qa.map(([q, a], n) => (
-                <details key={q} open={n === 0}>
+                <details key={q} open={n === 0} id={n === 0 ? "faq-vpn" : undefined}>
                   <summary>{q}</summary>
                   <p>{a}</p>
                 </details>

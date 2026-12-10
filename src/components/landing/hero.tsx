@@ -13,7 +13,7 @@ const C1 = {
   rows: ["wa", "ig", "yt", "sl", "mp"] as AppKey[],
   off: [["wa", "ig", "yt", "sl"], ["ig", "yt"], ["sl"]] as AppKey[][],
   sky: ["night", "morning", "evening"],
-  timers: { wa: "07:00–23:00", sl: "09:00–18:00" } as Partial<Record<AppKey, string>>,
+  timers: { wa: "23:00–07:00", sl: "18:00–09:00" } as Partial<Record<AppKey, string>>,
 };
 const C2 = { rows: ["wa", "yt", "tt", "ig", "mp"] as AppKey[], cycle: ["one", "wa", "yt", "tt", "ig"] as const };
 
@@ -116,7 +116,7 @@ export function Hero({ t, lang, ctaHref }: { t: T; lang: Locale; ctaHref: string
   const c2punct = /^[،,]/.test(t.c2b) ? t.c2b[0] : "";
   const c2rest = t.c2b.slice(c2punct.length).trimStart();
   const word = C2.cycle[i] ?? "one";
-  const off: AppKey[] = c1 ? C1.off[i] ?? [] : word === "one" ? [] : [word];
+  const off: AppKey[] = c1 ? C1.off[i] ?? [] : word === "one" ? ["wa"] : [word];
   const rows = c1 ? C1.rows : C2.rows;
   const clock = c1 ? t.scenes[i][0] : "10:24";
 

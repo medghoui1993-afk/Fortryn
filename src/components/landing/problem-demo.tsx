@@ -13,8 +13,8 @@ type T = Dictionary["landing"];
  * Problem section: one phone, three ways to quiet WhatsApp. Pick a way and see what happens
  * to the whole phone. It cycles by itself until the visitor taps a tab.
  */
-const TILES: AppKey[] = ["wa", "yt", "mp", "ph"];
-// Which tiles keep the internet, per way: Wi-Fi off, Do Not Disturb, Fortryn.
+const TILES: AppKey[] = ["wa", "yt", "mp", "ig"];
+// Which tiles keep the internet, per way: internet off, Do Not Disturb, Fortryn.
 const ONLINE = [
   [false, false, false, false],
   [true, true, true, true],
