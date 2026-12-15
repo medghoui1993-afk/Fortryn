@@ -1,0 +1,9 @@
+import type { MetadataRoute } from "next";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: { userAgent: "*", allow: "/", disallow: ["/download/"] },
+    sitemap: "https://fortryn.com/sitemap.xml",
+    host: "https://fortryn.com",
+  };
+}

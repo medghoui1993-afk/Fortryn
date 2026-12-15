@@ -8,7 +8,7 @@ const en: LegalDoc = {
   metaDescription:
     "Fortryn keeps your choices on your phone. Its VPN runs only on your device, with no server, no account, no ads and no analytics.",
   title: "Privacy policy",
-  updated: "Last updated: December 9, 2026",
+  updated: "Last updated: December 15, 2026",
   summaryTitle: "The short version",
   summary: [
     "The apps you take offline, their hours and your settings stay on your phone. We never receive them.",
@@ -83,7 +83,7 @@ const en: LegalDoc = {
       heading: "8. This website",
       paragraphs: [
         "fortryn.com is hosted by Vercel. Like most hosts, Vercel processes technical data such as your IP address and browser type to deliver the site and protect it from abuse.",
-        "The site has no ads, no analytics and no tracking cookies.",
+        "The site has no ads and no cookies. To see which pages people read, we use Vercel Web Analytics, which counts visits without cookies and without storing your IP address or anything that identifies you.",
         "If you join the waitlist, we keep your email address, the site language and the date you signed up, in a Supabase database in the European Union (Frankfurt). We use it only to tell you about Fortryn, and we delete it when you ask.",
       ],
     },
