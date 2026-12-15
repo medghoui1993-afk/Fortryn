@@ -25,6 +25,8 @@ const en = {
     "noteLink": "Read the privacy policy"
   },
   "footer": {
+    "guides": "Guides",
+    "safety": "Is Fortryn safe?",
     "privacy": "Privacy",
     "terms": "Terms",
     "contact": "Contact",

@@ -27,6 +27,8 @@ const fr: Dictionary = {
     "noteLink": "Lire la politique de confidentialité"
   },
   "footer": {
+    "guides": "Guides",
+    "safety": "Fortryn est-il sûr ?",
     "privacy": "Confidentialité",
     "terms": "Conditions",
     "contact": "Contact",

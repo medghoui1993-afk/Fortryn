@@ -1,7 +1,18 @@
 import Link from "next/link";
 import { localeNames, locales, type Locale } from "@/i18n/config";
 
-export function LanguageSwitcher({ current, label, path = "" }: { current: Locale; label: string; path?: string }) {
+export function LanguageSwitcher({
+  current,
+  label,
+  path = "",
+  available = locales,
+}: {
+  current: Locale;
+  label: string;
+  path?: string;
+  /** Languages that have this page; the others link to their home page. */
+  available?: readonly Locale[];
+}) {
   return (
     <details className="lsw">
       <summary aria-label={label}>
@@ -18,7 +29,7 @@ export function LanguageSwitcher({ current, label, path = "" }: { current: Local
         {locales.map((locale) => (
           <li key={locale}>
             <Link
-              href={`/${locale}${path}`}
+              href={available.includes(locale) ? `/${locale}${path}` : `/${locale}`}
               hrefLang={locale}
               lang={locale}
               aria-current={locale === current ? "true" : undefined}

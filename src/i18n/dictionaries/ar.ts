@@ -27,6 +27,8 @@ const ar: Dictionary = {
     "noteLink": "اقرأ سياسة الخصوصية"
   },
   "footer": {
+    "guides": "أدلة",
+    "safety": "هل Fortryn آمن؟",
     "privacy": "الخصوصية",
     "terms": "الشروط",
     "contact": "تواصل معنا",

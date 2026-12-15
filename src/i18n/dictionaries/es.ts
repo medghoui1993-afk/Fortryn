@@ -27,6 +27,8 @@ const es: Dictionary = {
     "noteLink": "Leer la política de privacidad"
   },
   "footer": {
+    "guides": "Guías",
+    "safety": "¿Es seguro Fortryn?",
     "privacy": "Privacidad",
     "terms": "Términos",
     "contact": "Contacto",

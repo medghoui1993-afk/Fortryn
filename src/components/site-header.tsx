@@ -1,10 +1,20 @@
 import Link from "next/link";
-import type { Locale } from "@/i18n/config";
+import { locales, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import { LanguageSwitcher } from "./language-switcher";
 import { Logo } from "./landing/bits";
 
-export function SiteHeader({ lang, nav, path = "" }: { lang: Locale; nav: Dictionary["nav"]; path?: string }) {
+export function SiteHeader({
+  lang,
+  nav,
+  path = "",
+  available = locales,
+}: {
+  lang: Locale;
+  nav: Dictionary["nav"];
+  path?: string;
+  available?: readonly Locale[];
+}) {
   const home = `/${lang}`;
   const links = [
     ["how", nav.how],
@@ -28,7 +38,7 @@ export function SiteHeader({ lang, nav, path = "" }: { lang: Locale; nav: Dictio
           ))}
         </nav>
         <div className="hright">
-          <LanguageSwitcher current={lang} label={nav.language} path={path} />
+          <LanguageSwitcher current={lang} label={nav.language} path={path} available={available} />
           <a className="btn btn-p hcta" href={`${home}#join`}>
             <span className="hl">{nav.cta}</span>
             <span className="hs">{nav.ctaShort}</span>

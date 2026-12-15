@@ -1,0 +1,33 @@
+# Fortryn
+
+> Fortryn is an Android app that cuts the internet for the apps you choose, at the hours you set, without root. One switch per app turns off its Wi-Fi and mobile data (or only one of them), and a schedule turns it off and on automatically, for example WhatsApp offline from 23:00 to 07:00. The rest of the phone stays online.
+
+Key facts:
+
+- Platform: Android. No root needed. Status: early access (December 2026).
+- How it works: Fortryn uses Android's VpnService on the device only. It connects to no server. Only the apps the user blocks are routed into it, and their traffic is dropped without being inspected. All other apps bypass it.
+- Fortryn does not hold Android's INTERNET permission, so it cannot send data anywhere. Its permissions: VPN (user-approved), list installed apps (QUERY_ALL_PACKAGES), restart after reboot, notifications, network state.
+- No account, no ads, no analytics in the app. Settings stay on the phone.
+- It is not a privacy VPN: it does not change the user's IP address or location.
+- Limits: it cannot block normal phone calls or SMS, cannot run alongside another VPN (Android allows one at a time), and is not an antivirus.
+- Pricing: the core app is free (per-app switches, Wi-Fi or mobile-only rules, one daily schedule for one app). Fortryn Pro is a one-time purchase with no subscription that gives every app its own schedule.
+- Languages: English, Arabic, French, Spanish.
+- Contact: privacy@fortryn.com
+
+## Guides
+
+- [How to cut the internet for one app on Android, without root](https://fortryn.com/en/guides/block-internet-for-one-app-android): built-in options on Samsung, Xiaomi and Pixel, where they stop, and how Fortryn works.
+- [How to turn off WhatsApp, TikTok or any app at night on Android](https://fortryn.com/en/guides/turn-off-apps-at-night-android): Do Not Disturb vs Focus mode vs cutting an app's internet.
+- [Is Fortryn safe?](https://fortryn.com/en/guides/is-fortryn-safe): every permission explained and how to check them.
+
+## Arabic
+
+- [كيف تقطع الإنترنت عن تطبيق واحد في Android دون روت](https://fortryn.com/ar/guides/block-internet-for-one-app-android)
+- [كيف توقف واتساب أو تيك توك أو أي تطبيق ليلًا تلقائيًا في Android](https://fortryn.com/ar/guides/turn-off-apps-at-night-android)
+- [هل Fortryn آمن؟](https://fortryn.com/ar/guides/is-fortryn-safe)
+
+## Site
+
+- [Home (English)](https://fortryn.com/en)
+- [Privacy policy](https://fortryn.com/en/privacy)
+- [Terms of use](https://fortryn.com/en/terms)
