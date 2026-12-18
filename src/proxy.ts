@@ -29,6 +29,6 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Skip Next and Vercel internals (/_vercel/insights for analytics) and any path that looks like a file.
-  matcher: ["/((?!_next|_vercel|.*\\..*).*)"],
+  // Skip Next and Vercel internals (/_vercel/insights for analytics), API routes, and any path that looks like a file.
+  matcher: ["/((?!_next|_vercel|api/|.*\\..*).*)"],
 };
